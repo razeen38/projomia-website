@@ -1,31 +1,39 @@
 # Projomia
-> Free iPhone app that keeps project photos, plans, notes and daily logs in a local library, with optional AI using your own OpenAI connection. For site managers, engineers and contractors worldwide.
+> Construction app for site photos, daily logs and project context. Free on iPhone (iOS 26 or later). Site engineers, civil engineers, contractors and project managers keep site photos, drawings, notes and daily logs together in one project, find what changed on site, coordinate the next step, and can optionally ask AI about the project using their own OpenAI connection.
 
-## Key pages
+## Start here
 - [Home](https://projomia.com/): what Projomia does and how to get it
-- [Support](https://projomia.com/support/): iPhone, Android early access and offline use
-- [Privacy](https://projomia.com/privacy/): local records and optional AI
-- [Try it](https://projomia.com/try.html): 30-second interactive example with fictional data
-- [Morning site briefing example](https://projomia.com/briefing.html): what a morning briefing should answer, with an interactive fictional example
-- [Construction delay example](https://projomia.com/decision-lab.html): three ways to respond to a late delivery, with fictional data
+- [How to use Projomia](https://projomia.com/how-to-use-projomia/): step-by-step first project with current app screenshots
+- [Site photo documentation](https://projomia.com/construction-photo-documentation-app/): photos filed by project, area and visit date, with notes
+- [Daily log app](https://projomia.com/construction-daily-log-app/): Daily Log as a site diary: progress, crew on site, progress per activity
+- [Construction site coordination](https://projomia.com/construction-site-coordination-app/): worked example linking a site photo, drawing and daily log to decide the next step
+- [AI project memory](https://projomia.com/ai-project-memory/): worked example of asking Projomia AI, choosing records and verifying the answer
+
+## Templates and guides
+- [Construction daily report template](https://projomia.com/construction-daily-report-template/): what to include, free printable template, DPR format
+- [Construction site inspection checklist](https://projomia.com/construction-inspection-checklist-template/): free printable checklist, inspections by location
 - [Offline construction app](https://projomia.com/offline-construction-app/): what works without signal, where records live
-- [Construction daily report template](https://projomia.com/construction-daily-report-template/): what to include, free printable template
-- [Construction daily log app](https://projomia.com/construction-daily-log-app/): Daily Log as a site diary on iPhone
-- [Construction photo documentation app](https://projomia.com/construction-photo-documentation-app/): how to document site progress with photos
-- [Construction site inspection checklist](https://projomia.com/construction-inspection-checklist-template/): free printable checklist, checklists by location
 - [Offline construction photo apps for iPhone, compared](https://projomia.com/best-offline-construction-photo-apps-iphone/): vendor-stated facts, checked 27 Nov 2026
 - [Free CompanyCam alternative](https://projomia.com/companycam-alternative/): factual comparison, checked 27 Nov 2026
-- [App Store](https://apps.apple.com/app/projomia/id6833906753): download for iPhone
+- [Morning site briefing example](https://projomia.com/briefing.html): interactive example with fictional data
+- [Construction delay example](https://projomia.com/decision-lab.html): three ways to respond to a late delivery, fictional data
+- [Support](https://projomia.com/support/) · [Privacy](https://projomia.com/privacy/)
 
-## Availability
-- iPhone: free on the App Store (iOS 18 or later). No subscription, ads or tracking.
-- Android: early access by request — email support@projomia.com with your Google Play email. No AI on Android.
+## Availability (checked against the App Store, 30 Nov 2026)
+- iPhone: free on the App Store, version 1.0.3, requires iOS 26 or later. No Projomia subscription, ads or tracking. App Store name: "Projomia: Site Photos & Logs". https://apps.apple.com/app/projomia/id6833906753
+- Android: early access by request: email support@projomia.com with your Google Play email. No AI on Android.
 - Mac: not yet available.
+- Language: English.
 
-## Facts
-- Records stay in a local library on the device. No Projomia account or server in this release.
-- Capture, notes, documents, Planner, Journal and Daily Log work offline.
-- AI is optional: connect your own OpenAI API key or ChatGPT sign-in. AI replies stay "unverified" until you confirm them.
+## Features (names as used in the app)
+- Photos: take or import site photos into a project and area; folders, visit dates, notes beside each photo; share stamped or original copies.
+- Work (Planner / Work Flow): activities, areas, contractors, status (active, ready, completed, blocked) and blockers.
+- Daily Log: progress, crew on site and progress per activity, linked to the work.
+- Journal: progress, decisions and issues, tagged to activities and areas.
+- Inspections: checklists by location with Pass, Issue or N/A, comments and photos.
+- Overview, "Needs your attention" and Focus: what is blocked or overdue and the next action.
+- Projomia AI (optional): uses your own OpenAI API key or ChatGPT sign-in; you start each request and can prioritize photos, drawings and documents, and Send lets it read the project for that question; replies are saved as unverified until you check them; OpenAI bills API usage.
+- Records stay in a local library on the iPhone. No Projomia account or server in this release. Capture, notes, Planner, Journal and Daily Log work offline.
 
 ## Contact
 - support@projomia.com
