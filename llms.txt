@@ -4,10 +4,12 @@
 ## Start here
 - [Home](https://projomia.com/): what Projomia does and how to get it
 - [How to use Projomia](https://projomia.com/how-to-use-projomia/): step-by-step first project with current app screenshots
-- [Site photo documentation](https://projomia.com/construction-photo-documentation-app/): photos filed by project, area and visit date, with notes
+- [Site photography and photo documentation](https://projomia.com/construction-photo-documentation-app/): photos filed by project, area and visit date, with notes
 - [Daily log app](https://projomia.com/construction-daily-log-app/): Daily Log as a site diary: progress, crew on site, progress per activity
-- [Construction site coordination](https://projomia.com/construction-site-coordination-app/): worked example linking a site photo, drawing and daily log to decide the next step
-- [AI project memory](https://projomia.com/ai-project-memory/): worked example of asking Projomia AI, choosing records and verifying the answer
+- [Construction site and project coordination](https://projomia.com/construction-site-coordination-app/): worked example linking a site photo, drawing and daily log to decide the next step
+- [AI project memory and context](https://projomia.com/ai-project-memory/): what AI context means for a construction project, and a worked example of asking Projomia AI, choosing records and verifying the answer
+- [App for site and civil engineers](https://projomia.com/app-for-site-and-civil-engineers/): photos by area, Daily Log and DPR, inspections, blockers and decisions in one record; not a calculator or CAD app
+- [Construction project management app](https://projomia.com/construction-project-management-app/): managing the work on site (activities, contractors, blockers, daily logs); no estimating, billing or shared cloud schedule
 
 ## Templates and guides
 - [Construction daily report template](https://projomia.com/construction-daily-report-template/): what to include, free printable template, DPR format
