@@ -10,7 +10,7 @@
   </url>
   <url>
     <loc>https://projomia.com/support/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projomia.com/support/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projomia.com/ar/support/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://projomia.com/support/"/>
@@ -18,7 +18,7 @@
   </url>
   <url>
     <loc>https://projomia.com/privacy/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projomia.com/privacy/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projomia.com/ar/privacy/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://projomia.com/privacy/"/>
@@ -26,7 +26,7 @@
   </url>
   <url>
     <loc>https://projomia.com/briefing.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projomia.com/briefing.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projomia.com/ar/briefing.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://projomia.com/briefing.html"/>
@@ -34,7 +34,7 @@
   </url>
   <url>
     <loc>https://projomia.com/try.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projomia.com/try.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projomia.com/ar/try.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://projomia.com/try.html"/>
@@ -42,7 +42,7 @@
   </url>
   <url>
     <loc>https://projomia.com/decision-lab.html</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projomia.com/decision-lab.html"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projomia.com/ar/decision-lab.html"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://projomia.com/decision-lab.html"/>
@@ -58,7 +58,7 @@
   </url>
   <url>
     <loc>https://projomia.com/construction-daily-report-template/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projomia.com/construction-daily-report-template/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projomia.com/ar/construction-daily-report-template/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://projomia.com/construction-daily-report-template/"/>
@@ -66,7 +66,7 @@
   </url>
   <url>
     <loc>https://projomia.com/best-offline-construction-photo-apps-iphone/</loc>
-    <lastmod>2026-11-27</lastmod>
+    <lastmod>2026-11-30</lastmod>
     <xhtml:link rel="alternate" hreflang="en" href="https://projomia.com/best-offline-construction-photo-apps-iphone/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projomia.com/ar/best-offline-construction-photo-apps-iphone/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://projomia.com/best-offline-construction-photo-apps-iphone/"/>
@@ -121,6 +121,16 @@
     <xhtml:link rel="alternate" hreflang="en" href="https://projomia.com/ai-project-memory/"/>
     <xhtml:link rel="alternate" hreflang="ar" href="https://projomia.com/ar/ai-project-memory/"/>
     <xhtml:link rel="alternate" hreflang="x-default" href="https://projomia.com/ai-project-memory/"/>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://projomia.com/app-for-site-and-civil-engineers/</loc>
+    <lastmod>2026-11-30</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://projomia.com/construction-project-management-app/</loc>
+    <lastmod>2026-11-30</lastmod>
     <priority>0.8</priority>
   </url>
   <url>
