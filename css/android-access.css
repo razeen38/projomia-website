@@ -1,0 +1,101 @@
+.android-badge svg {
+  width: 25px;
+  height: 25px;
+  flex: none;
+}
+
+.android-access-dialog {
+  position: fixed;
+  inset: 0;
+  box-sizing: border-box;
+  width: min(520px, calc(100% - 32px));
+  max-height: calc(100% - 32px);
+  margin: auto;
+  padding: 0;
+  overflow: auto;
+  border: 1px solid #dcd4c2;
+  border-radius: 17px;
+  background: #fffcf5;
+  color: #203a31;
+  box-shadow: 0 16px 55px #11281e55;
+}
+
+.android-access-dialog::backdrop {
+  background: #172b23a6;
+}
+
+.android-access-inner {
+  position: relative;
+  padding: 23px;
+}
+
+.android-access-inner h2 {
+  margin: 0 0 10px;
+  padding-inline-end: 47px;
+  font-size: clamp(1.4rem, 5vw, 1.95rem);
+  line-height: 1.2;
+}
+
+.android-access-inner p {
+  margin: 0 0 16px;
+  color: #54625a;
+  line-height: 1.5;
+}
+
+.android-access-close {
+  position: absolute;
+  inset-block-start: 16px;
+  inset-inline-end: 16px;
+  width: 44px;
+  height: 44px;
+  border: 1px solid #dcd4c2;
+  border-radius: 50%;
+  background: #f5f1e7;
+  color: #203a31;
+  font: inherit;
+  font-size: 1.4rem;
+  cursor: pointer;
+}
+
+.android-access-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.android-access-actions a {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  min-height: 44px;
+  box-sizing: border-box;
+  padding: 8px 12px;
+  border: 1px solid #dcd4c2;
+  border-radius: 8px;
+  color: #203a31;
+  font-size: .875rem;
+  font-weight: 650;
+  line-height: 1.3;
+  text-decoration: none;
+}
+
+.android-access-actions .android-access-whatsapp {
+  border-color: #163128;
+  background: #163128;
+  color: #fffcf5;
+}
+
+.android-access-actions svg {
+  width: 18px;
+  height: 18px;
+  flex: none;
+}
+
+.android-access-whatsapp svg {
+  color: #8defb0;
+}
+
+.android-access-dialog :focus-visible {
+  outline: 2px solid #916522;
+  outline-offset: 2px;
+}
