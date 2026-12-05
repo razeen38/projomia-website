@@ -101,15 +101,39 @@ p.lead{font-size:17px;line-height:1.5;color:var(--muted);max-width:30em}
 @keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(245,239,228,.45)}50%{box-shadow:0 0 0 12px rgba(245,239,228,0)}}
 
 /* problem */
-.problem{max-width:560px;width:100%;display:flex;flex-direction:column;gap:18px}
+.problem{max-width:600px;width:100%;display:flex;flex-direction:column;gap:16px}
+.problem .sub{font-size:15px;color:var(--muted);line-height:1.45}
 .pains{display:grid;gap:10px}
-.pain{display:flex;align-items:center;gap:14px;text-align:left;padding:14px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);font-size:15.5px;line-height:1.35;transition:all .25s}
-.pain .ico{flex:0 0 36px;height:36px;border-radius:10px;display:grid;place-items:center;background:#f3e6e3;font-size:18px;transition:all .25s}
+.pain{display:flex;align-items:flex-start;gap:14px;text-align:left;padding:14px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);line-height:1.35;transition:background .25s,border-color .25s;width:100%}
+.pain:focus{outline:none}.pain:focus-visible{outline:2px solid var(--brass);outline-offset:2px}
+.pain .ico{flex:0 0 36px;height:36px;border-radius:10px;display:grid;place-items:center;background:#f3e6e3;font-size:18px}
+.pain .body{flex:1;display:flex;flex-direction:column;gap:4px}
+.pain .tag{display:block;font-size:10.5px;font-weight:800;letter-spacing:.1em;text-transform:uppercase}
+.pain .was .tag{color:#b04a3a}
+.pain .was .txt{font-size:15.5px;color:var(--ink)}
+.pain .fix{display:none;margin-top:6px;padding-top:8px;border-top:1px dashed #bcd3c5}
+.pain .fix .tag{color:#2c6a49}
+.pain .fix .txt{font-size:15.5px;font-weight:600;color:#1f5a3c}
+.pain .tap{align-self:center;flex:0 0 auto;font-size:12px;font-weight:700;color:#fff;background:var(--green);padding:6px 11px;border-radius:99px;white-space:nowrap}
 .pain.fixed{border-color:#bcd3c5;background:#f4faf6}
 .pain.fixed .ico{background:#d8ecdf}
-.pain .fix{display:none;color:#2c6a49;font-weight:600}
-.pain.fixed .was{display:none}.pain.fixed .fix{display:inline}
-.hint{font-size:13px;color:var(--muted)}
+.pain.fixed .was .txt{text-decoration:line-through;color:var(--muted);font-size:14px}
+.pain.fixed .fix{display:block}
+.pain.fixed .tap{display:none}
+.prow{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.hint{font-size:13.5px;color:var(--muted)}
+.linkbtn{font-size:14px;font-weight:700;color:var(--green);text-decoration:underline}
+.nextbtn{display:none;align-self:flex-start;background:var(--green);color:#f5efe4;font-weight:700;font-size:15px;padding:12px 20px;border-radius:99px}
+.problem.done .nextbtn{display:inline-block}
+.problem.done #showAll{display:none}
+
+.pain.fixed{padding:10px 14px}
+.pain.fixed .was .tag{display:none}
+.pain.fixed .fix{margin-top:3px;padding-top:5px}
+.problem.done .sub,.problem.done .prow{display:none}
+@media (max-height:760px){.problem{gap:12px}.problem h2{font-size:30px}.pain{padding:11px 14px}.pain .ico{flex-basis:30px;height:30px;font-size:15px}}
+@media (max-width:819px){.problem.done .pain .was{display:none}.problem.done .pain .fix{margin:0;padding:0;border:0}.problem.done .nextbtn{align-self:stretch;text-align:center}}
+.slide{justify-content:safe center;overflow-y:auto}
 
 /* AI demo */
 .ai{width:100%;max-width:980px;height:100%;display:flex;flex-direction:column;align-items:center;gap:14px}
@@ -177,16 +201,21 @@ p.lead{font-size:17px;line-height:1.5;color:var(--muted);max-width:30em}
 
     <!-- 2 problem -->
     <section class="slide light" data-title="Sound familiar?">
-      <div class="problem">
+      <div class="problem" id="problem">
         <div class="kicker">Sound familiar?</div>
-        <h2>Site records end up all over the place<span class="dot">.</span></h2>
+        <h2 id="probTitle">4 everyday site problems<span class="dot">.</span></h2>
+        <p class="sub" id="probSub">Tap <b>Fix it</b> on each one to see how Projomia solves it.</p>
         <div class="pains" id="pains">
-          <button class="pain" type="button"><span class="ico">📱</span><span><span class="was">Site photos lost in WhatsApp groups and camera rolls</span><span class="fix">Photos filed by project, area and visit date</span></span></button>
-          <button class="pain" type="button"><span class="ico">📒</span><span><span class="was">Daily reports written on paper or rebuilt at night</span><span class="fix">Daily Log filled in on site, linked to the work</span></span></button>
-          <button class="pain" type="button"><span class="ico">⛔</span><span><span class="was">Blockers only noticed when the job is already late</span><span class="fix">“Needs your attention” shows what's blocked</span></span></button>
-          <button class="pain" type="button"><span class="ico">📶</span><span><span class="was">No signal on site, so nothing gets recorded</span><span class="fix">Works offline, records stay on your iPhone</span></span></button>
+          <button class="pain" type="button"><span class="ico">📱</span><span class="body"><span class="was"><span class="tag">The problem</span><span class="txt">Site photos lost in WhatsApp groups and camera rolls</span></span><span class="fix"><span class="tag">&#10003; With Projomia</span><span class="txt">Every photo filed by project, area and visit date</span></span></span><span class="tap">Fix it</span></button>
+          <button class="pain" type="button"><span class="ico">📒</span><span class="body"><span class="was"><span class="tag">The problem</span><span class="txt">Daily reports written on paper or rebuilt at night</span></span><span class="fix"><span class="tag">&#10003; With Projomia</span><span class="txt">Daily Log filled in on site, linked to the work</span></span></span><span class="tap">Fix it</span></button>
+          <button class="pain" type="button"><span class="ico">⛔</span><span class="body"><span class="was"><span class="tag">The problem</span><span class="txt">Blockers only noticed when the job is already late</span></span><span class="fix"><span class="tag">&#10003; With Projomia</span><span class="txt">“Needs your attention” shows what’s blocked today</span></span></span><span class="tap">Fix it</span></button>
+          <button class="pain" type="button"><span class="ico">📶</span><span class="body"><span class="was"><span class="tag">The problem</span><span class="txt">No signal on site, so nothing gets recorded</span></span><span class="fix"><span class="tag">&#10003; With Projomia</span><span class="txt">Works offline. Records stay on your iPhone</span></span></span><span class="tap">Fix it</span></button>
         </div>
-        <p class="hint" id="painHint">Tap each one to see how Projomia fixes it.</p>
+        <div class="prow">
+          <p class="hint" id="painHint">0 of 4 fixed</p>
+          <button class="linkbtn" id="showAll" type="button">Show all fixes</button>
+        </div>
+        <button class="nextbtn" type="button" data-go="next">See how it works in the app →</button>
       </div>
     </section>
 
@@ -396,13 +425,17 @@ p.lead{font-size:17px;line-height:1.5;color:var(--muted);max-width:30em}
     if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.3)go(cur+(dx<0?1:-1));
   },{passive:true});
 
-  // problem → solution toggles
+  // problem -> solution
   var pains=[].slice.call(document.querySelectorAll('.pain'));
-  pains.forEach(function(p){p.addEventListener('click',function(){
-    p.classList.toggle('fixed');
-    var all=pains.every(function(x){return x.classList.contains('fixed')});
-    document.getElementById('painHint').textContent=all?'That’s Projomia. Let’s look inside →':'Tap each one to see how Projomia fixes it.';
-  })});
+  function painState(){
+    var k=pains.filter(function(x){return x.classList.contains('fixed')}).length,all=k===pains.length;
+    document.getElementById('problem').classList.toggle('done',all);
+    document.getElementById('painHint').textContent=all?'All 4 fixed, in one app.':k+' of 4 fixed';
+    document.getElementById('probTitle').innerHTML=(all?'Projomia fixes all four':'4 everyday site problems')+'<span class="dot">.</span>';
+    document.getElementById('probSub').innerHTML=all?'Next, see each one inside the app.':'Tap <b>Fix it</b> on each one to see how Projomia solves it.';
+  }
+  pains.forEach(function(p){p.addEventListener('click',function(){p.classList.toggle('fixed');painState()})});
+  document.getElementById('showAll').addEventListener('click',function(){pains.forEach(function(p){p.classList.add('fixed')});painState()});
 
   // AI stepper
   var ai=[
