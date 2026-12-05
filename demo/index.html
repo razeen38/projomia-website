@@ -1,0 +1,442 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.googletagmanager.com https://*.google-analytics.com; style-src 'self' 'unsafe-inline'; img-src 'self' data: https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com; frame-src https://www.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WRR46BM2"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());</script>
+<title>See Projomia in 60 seconds | Construction app demo</title>
+<link rel="canonical" href="https://projomia.com/demo/">
+<meta name="description" content="A 60-second tap-through demo of Projomia: site photos, daily logs, work, inspections and optional AI in one free iPhone app for site engineers and contractors.">
+<meta name="theme-color" content="#1c3329">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" href="/favicon-192.png" type="image/png" sizes="192x192">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<meta property="og:site_name" content="Projomia">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://projomia.com/demo/">
+<meta property="og:title" content="See Projomia in 60 seconds">
+<meta property="og:description" content="Tap through the app: site photos, daily logs, work and inspections in one free iPhone app. No account, works offline.">
+<meta property="og:image" content="https://projomia.com/og.png?v=2">
+<meta property="og:image:secure_url" content="https://projomia.com/og.png?v=2">
+<meta property="og:image:type" content="image/png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Projomia: construction app for site photos, daily logs and project context.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="See Projomia in 60 seconds">
+<meta name="twitter:description" content="Tap through the app: site photos, daily logs, work and inspections in one free iPhone app.">
+<meta name="twitter:image" content="https://projomia.com/og.png?v=2">
+<meta name="apple-itunes-app" content="app-id=6833906753">
+<style>
+:root{
+  --ink:#1c1915;--muted:#5c564c;--paper:#f2ede3;--card:#fffdf8;--line:#e3dccf;
+  --brass:#a87a3f;--brass-l:#d6b07a;--green:#1c3329;--green-2:#25443a;
+  --serif:"Iowan Old Style",Palatino,"Palatino Linotype",Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;
+}
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{height:100%;overflow:hidden;background:var(--green);color:var(--ink);font-family:var(--sans);-webkit-tap-highlight-color:transparent}
+button{font:inherit;color:inherit;background:none;border:0;cursor:pointer}
+a{color:inherit}
+
+.deck{position:fixed;inset:0;display:flex;flex-direction:column;overflow:hidden}
+.bars{position:absolute;z-index:20;top:0;left:0;right:0;display:flex;gap:4px;padding:calc(env(safe-area-inset-top) + 10px) 14px 0}
+.bars i{flex:1;height:3px;border-radius:3px;background:rgba(255,255,255,.28);overflow:hidden}
+.bars i b{display:block;height:100%;width:0;background:#fff;transition:width .35s ease}
+.bars i.done b{width:100%}
+.dark-ui .bars i{background:rgba(28,25,21,.15)}.dark-ui .bars i b{background:var(--ink)}
+.top{position:absolute;z-index:20;top:calc(env(safe-area-inset-top) + 22px);left:14px;right:14px;display:flex;align-items:center;justify-content:space-between;color:#fff;font-size:13px;font-weight:600;letter-spacing:.02em;pointer-events:none}
+.top .brand{display:flex;align-items:center;gap:8px}
+.top .brand img{width:22px;height:22px;border-radius:6px}
+.top button{pointer-events:auto;padding:6px 10px;border-radius:99px;background:rgba(255,255,255,.14);font-size:12px}
+.dark-ui .top{color:var(--ink)}.dark-ui .top button{background:rgba(28,25,21,.08)}
+
+.slides{position:relative;flex:1}
+.slide{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;padding:calc(env(safe-area-inset-top) + 64px) 22px calc(env(safe-area-inset-bottom) + 92px);opacity:0;visibility:hidden;transform:translateX(30px);transition:opacity .4s ease,transform .45s cubic-bezier(.2,.8,.2,1),visibility 0s .45s}
+.slide.on{opacity:1;visibility:visible;transform:none;transition:opacity .4s ease,transform .45s cubic-bezier(.2,.8,.2,1)}
+.slide.back{transform:translateX(-30px)}
+.slide.light{background:var(--paper)}
+.slide.dark{background:var(--green);color:#f5efe4}
+
+.kicker{font-size:12px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--brass)}
+.dark .kicker{color:var(--brass-l)}
+h1,h2{font-family:var(--serif);font-weight:400;line-height:1.05;letter-spacing:-.01em}
+h1{font-size:clamp(38px,10vw,64px)}
+h2{font-size:clamp(30px,8vw,46px)}
+p.lead{font-size:17px;line-height:1.5;color:var(--muted);max-width:30em}
+.dark p.lead{color:rgba(245,239,228,.78)}
+.dot{color:var(--brass)}.dark .dot{color:var(--brass-l)}
+
+/* feature slides */
+.feat{display:flex;flex-direction:column;align-items:center;gap:16px;width:100%;max-width:980px;height:100%}
+.shot{flex:1;min-height:0;display:flex;align-items:center;justify-content:center}
+.shot img{max-height:100%;max-width:100%;width:auto;border-radius:22px;box-shadow:0 24px 60px -20px rgba(0,0,0,.45);display:block}
+.copy{text-align:center;max-width:30em}
+.copy .kicker{margin-bottom:6px}
+.copy p{font-size:16px;line-height:1.45;color:var(--muted)}
+.dark .copy p{color:rgba(245,239,228,.8)}
+.chips{display:flex;flex-wrap:wrap;justify-content:center;gap:6px;margin-top:10px}
+.chips span{font-size:12.5px;padding:5px 10px;border-radius:99px;background:rgba(168,122,63,.12);color:#6d4d26;font-weight:600}
+.dark .chips span{background:rgba(214,176,122,.16);color:var(--brass-l)}
+@media (min-width:820px) and (min-aspect-ratio:1/1){
+  .feat{flex-direction:row;gap:56px}
+  .feat .shot{flex:0 0 auto;height:100%}
+  .copy{text-align:left;flex:1}
+  .copy h2{font-size:48px;margin:6px 0 14px}
+  .copy p{font-size:18px}
+  .chips{justify-content:flex-start}
+}
+@media (max-width:819px),(max-aspect-ratio:1/1){ .copy h2{display:none} }
+
+/* cover */
+.cover{text-align:center;gap:22px;display:flex;flex-direction:column;align-items:center;max-width:620px}
+.cover .logo{width:84px;height:84px;border-radius:22px;box-shadow:0 12px 40px rgba(0,0,0,.35)}
+.cover .start{margin-top:8px;display:inline-flex;align-items:center;gap:10px;background:#f5efe4;color:var(--green);padding:15px 26px;border-radius:99px;font-weight:700;font-size:16px}
+.cover small{font-size:13px;color:rgba(245,239,228,.6)}
+.pulse{animation:pulse 2.2s ease-in-out infinite}
+@keyframes pulse{0%,100%{box-shadow:0 0 0 0 rgba(245,239,228,.45)}50%{box-shadow:0 0 0 12px rgba(245,239,228,0)}}
+
+/* problem */
+.problem{max-width:560px;width:100%;display:flex;flex-direction:column;gap:18px}
+.pains{display:grid;gap:10px}
+.pain{display:flex;align-items:center;gap:14px;text-align:left;padding:14px 16px;border-radius:16px;background:var(--card);border:1px solid var(--line);font-size:15.5px;line-height:1.35;transition:all .25s}
+.pain .ico{flex:0 0 36px;height:36px;border-radius:10px;display:grid;place-items:center;background:#f3e6e3;font-size:18px;transition:all .25s}
+.pain.fixed{border-color:#bcd3c5;background:#f4faf6}
+.pain.fixed .ico{background:#d8ecdf}
+.pain .fix{display:none;color:#2c6a49;font-weight:600}
+.pain.fixed .was{display:none}.pain.fixed .fix{display:inline}
+.hint{font-size:13px;color:var(--muted)}
+
+/* AI demo */
+.ai{width:100%;max-width:980px;height:100%;display:flex;flex-direction:column;align-items:center;gap:14px}
+.ai .shot img{transition:opacity .25s}
+.steps{display:flex;gap:6px;flex-wrap:wrap;justify-content:center}
+.steps button{font-size:13px;font-weight:600;padding:8px 12px;border-radius:99px;background:rgba(245,239,228,.1);color:rgba(245,239,228,.8)}
+.steps button.on{background:var(--brass-l);color:var(--green)}
+@media (min-width:820px) and (min-aspect-ratio:1/1){
+  .ai{flex-direction:row;gap:56px}.ai .shot{height:100%}
+  .ai .copy{text-align:left}.steps{justify-content:flex-start;margin-top:16px}
+}
+
+/* trust grid */
+.trust{max-width:640px;width:100%;display:flex;flex-direction:column;gap:20px;text-align:center}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.grid div{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:16px 12px;text-align:left}
+.grid b{display:block;font-family:var(--serif);font-weight:400;font-size:22px;margin-bottom:3px}
+.grid span{font-size:13.5px;color:var(--muted);line-height:1.35}
+
+/* final CTA */
+.cta{max-width:520px;width:100%;display:flex;flex-direction:column;align-items:center;gap:18px;text-align:center}
+.btn{display:flex;align-items:center;justify-content:center;gap:10px;width:100%;padding:16px 20px;border-radius:16px;font-weight:700;font-size:16px;text-decoration:none}
+.btn.primary{background:#f5efe4;color:var(--green)}
+.btn.ghost{border:1px solid rgba(245,239,228,.3);color:#f5efe4}
+.btn.wa{background:#25d366;color:#08331a}
+.btn svg{width:22px;height:22px;flex:0 0 22px}
+.btns{display:grid;gap:10px;width:100%}
+.fine{font-size:12.5px;color:rgba(245,239,228,.55);line-height:1.5}
+.replay{font-size:13px;color:rgba(245,239,228,.7);text-decoration:underline}
+
+/* bottom nav */
+.nav{position:absolute;z-index:20;left:0;right:0;bottom:0;padding:12px 16px calc(env(safe-area-inset-bottom) + 14px);display:flex;align-items:center;gap:10px}
+.nav .arrow{width:46px;height:46px;border-radius:50%;display:grid;place-items:center;background:rgba(255,255,255,.14);color:#fff;font-size:20px;flex:0 0 46px}
+.nav .arrow:disabled{opacity:.3}
+.nav .get{flex:1;height:46px;border-radius:99px;background:#f5efe4;color:var(--green);font-weight:700;font-size:15px;display:flex;align-items:center;justify-content:center;gap:8px;text-decoration:none}
+.dark-ui .nav .arrow{background:rgba(28,25,21,.08);color:var(--ink)}
+.dark-ui .nav .get{background:var(--green);color:#f5efe4}
+.hide-get .nav .get{visibility:hidden}
+.swipe-hint{position:absolute;z-index:21;bottom:calc(env(safe-area-inset-bottom) + 76px);left:50%;transform:translateX(-50%);font-size:12px;color:rgba(28,25,21,.55);opacity:0;transition:opacity .4s;pointer-events:none;white-space:nowrap}
+.swipe-hint.show{opacity:1}
+@media (prefers-reduced-motion:reduce){.slide{transition:opacity .2s}.pulse{animation:none}}
+</style>
+</head>
+<body>
+<div class="deck" id="deck">
+  <div class="bars" id="bars" aria-hidden="true"></div>
+  <div class="top">
+    <span class="brand"><img src="/img/logo-96.png" alt="">Projomia</span>
+    <button id="shareTop" type="button" aria-label="Share this demo">Share ↗</button>
+  </div>
+
+  <main class="slides" id="slides" aria-live="polite">
+
+    <!-- 1 cover -->
+    <section class="slide dark" data-title="Welcome">
+      <div class="cover">
+        <img class="logo" src="/img/logo-96.png" alt="Projomia logo" width="84" height="84">
+        <div class="kicker">The construction site app</div>
+        <h1>Your whole site,<br>in your pocket<span class="dot">.</span></h1>
+        <p class="lead">Site photos, daily logs, work and inspections together in one project. Free on iPhone.</p>
+        <button class="start pulse" type="button" data-go="next">See it in 60 seconds →</button>
+        <small>Tap or swipe to move through the demo</small>
+      </div>
+    </section>
+
+    <!-- 2 problem -->
+    <section class="slide light" data-title="Sound familiar?">
+      <div class="problem">
+        <div class="kicker">Sound familiar?</div>
+        <h2>Site records end up all over the place<span class="dot">.</span></h2>
+        <div class="pains" id="pains">
+          <button class="pain" type="button"><span class="ico">📱</span><span><span class="was">Site photos lost in WhatsApp groups and camera rolls</span><span class="fix">Photos filed by project, area and visit date</span></span></button>
+          <button class="pain" type="button"><span class="ico">📒</span><span><span class="was">Daily reports written on paper or rebuilt at night</span><span class="fix">Daily Log filled in on site, linked to the work</span></span></button>
+          <button class="pain" type="button"><span class="ico">⛔</span><span><span class="was">Blockers only noticed when the job is already late</span><span class="fix">“Needs your attention” shows what's blocked</span></span></button>
+          <button class="pain" type="button"><span class="ico">📶</span><span><span class="was">No signal on site, so nothing gets recorded</span><span class="fix">Works offline, records stay on your iPhone</span></span></button>
+        </div>
+        <p class="hint" id="painHint">Tap each one to see how Projomia fixes it.</p>
+      </div>
+    </section>
+
+    <!-- 3 photos -->
+    <section class="slide light" data-title="Photos">
+      <div class="feat">
+        <div class="shot"><img src="/img/app/01-progress-photos-640.jpg" srcset="/img/app/01-progress-photos-640.jpg 640w, /img/app/01-progress-photos-1100.jpg 1100w" sizes="(min-width:820px) 420px, 90vw" alt="Projomia photo library with site photos grouped by area"></div>
+        <div class="copy">
+          <div class="kicker">1 · Site photos</div>
+          <h2>Every photo where it belongs<span class="dot">.</span></h2>
+          <p>Take or import photos straight into a project and area. Add a note beside each one, then share stamped or original copies.</p>
+          <div class="chips"><span>By area</span><span>Notes</span><span>Stamped sharing</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 visit dates -->
+    <section class="slide dark" data-title="Visit dates">
+      <div class="feat">
+        <div class="shot"><img loading="lazy" src="/img/app/04-visit-dates-640.jpg" srcset="/img/app/04-visit-dates-640.jpg 640w, /img/app/04-visit-dates-1100.jpg 1100w" sizes="(min-width:820px) 420px, 90vw" alt="Photos grouped by site visit date"></div>
+        <div class="copy">
+          <div class="kicker">2 · Visit dates</div>
+          <h2>See what changed since last visit<span class="dot">.</span></h2>
+          <p>Photos are grouped by visit date, so you can compare progress on the same area week by week.</p>
+          <div class="chips"><span>Timeline</span><span>Compare</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 overview -->
+    <section class="slide light" data-title="Overview">
+      <div class="feat">
+        <div class="shot"><img loading="lazy" src="/img/app/02-project-overview-640.jpg" srcset="/img/app/02-project-overview-640.jpg 640w, /img/app/02-project-overview-1100.jpg 1100w" sizes="(min-width:820px) 420px, 90vw" alt="Project overview showing items that need attention"></div>
+        <div class="copy">
+          <div class="kicker">3 · Overview</div>
+          <h2>Know what needs you today<span class="dot">.</span></h2>
+          <p>Open a project and see what's blocked, overdue or waiting on an inspection. No digging needed.</p>
+          <div class="chips"><span>Needs your attention</span><span>Project pulse</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 6 work -->
+    <section class="slide light" data-title="Work">
+      <div class="feat">
+        <div class="shot"><img loading="lazy" src="/img/app/03-work-flow-640.jpg" srcset="/img/app/03-work-flow-640.jpg 640w, /img/app/03-work-flow-1100.jpg 1100w" sizes="(min-width:820px) 420px, 90vw" alt="Work flow with activities, contractors and status"></div>
+        <div class="copy">
+          <div class="kicker">4 · Work &amp; Daily Log</div>
+          <h2>Activities, crews and blockers<span class="dot">.</span></h2>
+          <p>Plan activities by area and contractor and mark them active, ready, completed or blocked. The Daily Log records progress and crew on site against that work.</p>
+          <div class="chips"><span>Planner</span><span>Daily Log</span><span>Blockers</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 7 linked evidence -->
+    <section class="slide dark" data-title="Linked evidence">
+      <div class="feat">
+        <div class="shot"><img loading="lazy" src="/img/app/05-linked-evidence-640.jpg" srcset="/img/app/05-linked-evidence-640.jpg 640w, /img/app/05-linked-evidence-1100.jpg 1100w" sizes="(min-width:820px) 420px, 90vw" alt="Activity details linked to site photos and the daily log"></div>
+        <div class="copy">
+          <div class="kicker">5 · Linked evidence</div>
+          <h2>The photo behind every task<span class="dot">.</span></h2>
+          <p>Each activity shows the photos, notes and Daily Log entries behind it. When someone asks “what happened here?”, the answer is one tap away.</p>
+          <div class="chips"><span>Photos</span><span>Notes</span><span>Daily Log</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 8 inspections -->
+    <section class="slide light" data-title="Inspections">
+      <div class="feat">
+        <div class="shot"><img loading="lazy" src="/img/app/06-inspections-640.jpg" srcset="/img/app/06-inspections-640.jpg 640w, /img/app/06-inspections-1100.jpg 1100w" sizes="(min-width:820px) 420px, 90vw" alt="Inspection checklist with pass, issue and N/A"></div>
+        <div class="copy">
+          <div class="kicker">6 · Inspections</div>
+          <h2>Checklists by location<span class="dot">.</span></h2>
+          <p>Walk the site and mark each item Pass, Issue or N/A, with comments and photos attached.</p>
+          <div class="chips"><span>Pass</span><span>Issue</span><span>N/A</span><span>Photos</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9 journal -->
+    <section class="slide light" data-title="Journal">
+      <div class="feat">
+        <div class="shot"><img loading="lazy" src="/img/app/07-project-journal-640.jpg" srcset="/img/app/07-project-journal-640.jpg 640w, /img/app/07-project-journal-1100.jpg 1100w" sizes="(min-width:820px) 420px, 90vw" alt="Project journal with progress, decisions and issues"></div>
+        <div class="copy">
+          <div class="kicker">7 · Journal</div>
+          <h2>Decisions you can find later<span class="dot">.</span></h2>
+          <p>Record progress, decisions and issues, tagged to activities and areas, so nothing depends on memory.</p>
+          <div class="chips"><span>Progress</span><span>Decisions</span><span>Issues</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 10 AI interactive -->
+    <section class="slide dark" data-title="Projomia AI">
+      <div class="ai">
+        <div class="shot"><img id="aiImg" loading="lazy" src="/img/app/ai-1-question-640.jpg" alt="Asking Projomia AI a question about the project"></div>
+        <div class="copy">
+          <div class="kicker">8 · Projomia AI (optional)</div>
+          <h2>Ask your project a question<span class="dot">.</span></h2>
+          <p id="aiText">Ask in plain words, like “what's holding up the lobby?”</p>
+          <div class="steps" id="aiSteps">
+            <button type="button" class="on" data-i="0">Ask</button>
+            <button type="button" data-i="1">Pick sources</button>
+            <button type="button" data-i="2">Answer</button>
+            <button type="button" data-i="3">Check it</button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 11 trust -->
+    <section class="slide light" data-title="Free & private">
+      <div class="trust">
+        <div class="kicker">Built for the site</div>
+        <h2>Free, private and offline<span class="dot">.</span></h2>
+        <div class="grid">
+          <div><b>Free</b><span>No subscription and no ads.</span></div>
+          <div><b>Offline</b><span>Photos, notes, Planner and Daily Log work without signal.</span></div>
+          <div><b>Private</b><span>No account needed. Records stay on your iPhone.</span></div>
+          <div><b>Your AI, if you want</b><span>Use your own OpenAI connection, or switch it off.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 12 CTA -->
+    <section class="slide dark" data-title="Get Projomia">
+      <div class="cta">
+        <img class="logo" src="/img/logo-96.png" alt="" width="72" height="72" style="border-radius:18px">
+        <h2>Start your first project today<span class="dot">.</span></h2>
+        <p class="lead">Set it up in a couple of minutes, with no sign-up.</p>
+        <div class="btns">
+          <a class="btn primary" id="getIos" href="https://apps.apple.com/app/projomia/id6833906753" rel="noopener">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M16.37 12.6c-.02-2.3 1.88-3.4 1.97-3.46-1.07-1.57-2.74-1.78-3.33-1.8-1.42-.14-2.77.83-3.49.83-.72 0-1.83-.81-3.01-.79-1.55.02-2.98.9-3.78 2.29-1.61 2.8-.41 6.94 1.16 9.21.77 1.11 1.68 2.36 2.88 2.31 1.16-.05 1.6-.75 3-.75s1.79.75 3.01.72c1.25-.02 2.03-1.13 2.79-2.25.88-1.29 1.24-2.53 1.26-2.6-.03-.01-2.42-.93-2.46-3.71zM14.08 5.85c.64-.77 1.07-1.85.95-2.92-.92.04-2.03.61-2.69 1.38-.59.68-1.11 1.77-.97 2.82 1.02.08 2.07-.52 2.71-1.28z"/></svg>
+            Download free on the App Store
+          </a>
+          <a class="btn ghost" id="getAndroid" href="https://wa.me/966554353195?text=Hello%20Projomia%20team%2C%20I%20would%20like%20to%20join%20Projomia%20Android%20early%20access.%0A%0AGoogle%20Play%20Store%20registered%20email%3A" rel="noopener">
+            Android? Request early access
+          </a>
+          <button class="btn wa" id="shareWa" type="button">
+            <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.47 14.38c-.3-.15-1.75-.86-2.02-.96-.27-.1-.47-.15-.67.15-.2.3-.77.96-.94 1.16-.17.2-.35.22-.64.07-.3-.15-1.25-.46-2.39-1.47-.88-.79-1.48-1.76-1.65-2.06-.17-.3-.02-.46.13-.6.13-.13.3-.35.45-.52.15-.17.2-.3.3-.5.1-.2.05-.37-.03-.52-.07-.15-.67-1.61-.92-2.2-.24-.58-.49-.5-.67-.51h-.57c-.2 0-.52.07-.79.37-.27.3-1.04 1.02-1.04 2.48s1.07 2.88 1.21 3.08c.15.2 2.1 3.2 5.08 4.49.71.31 1.26.49 1.69.63.71.23 1.36.2 1.87.12.57-.08 1.75-.72 2-1.41.25-.69.25-1.29.17-1.41-.07-.12-.27-.2-.57-.35zM12.05 21.5h-.01a9.4 9.4 0 0 1-4.8-1.32l-.34-.2-3.57.94.95-3.48-.22-.36a9.43 9.43 0 0 1-1.45-5.03c0-5.2 4.24-9.44 9.45-9.44a9.4 9.4 0 0 1 6.68 2.77 9.38 9.38 0 0 1 2.76 6.68c0 5.21-4.24 9.44-9.45 9.44zm8.04-17.48A11.3 11.3 0 0 0 12.05.7C5.78.7.68 5.8.68 12.06c0 2 .52 3.96 1.52 5.68L.58 23.3l5.7-1.5a11.33 11.33 0 0 0 5.77 1.47h.01c6.26 0 11.36-5.1 11.36-11.36 0-3.04-1.18-5.89-3.33-8.04z"/></svg>
+            Share with a colleague on WhatsApp
+          </button>
+        </div>
+        <p class="fine">iPhone with iOS 26 or later · English · Questions? support@projomia.com</p>
+        <button class="replay" type="button" data-go="0">↺ Watch the demo again</button>
+      </div>
+    </section>
+  </main>
+
+  <div class="swipe-hint" id="swipeHint">Swipe, or tap the screen to continue →</div>
+
+  <nav class="nav">
+    <button class="arrow" type="button" data-go="prev" aria-label="Previous">‹</button>
+    <a class="get" id="getNav" href="https://apps.apple.com/app/projomia/id6833906753" rel="noopener">Get Projomia, free</a>
+    <button class="arrow" type="button" data-go="next" aria-label="Next">›</button>
+  </nav>
+</div>
+
+<script>
+(function(){
+  var slides=[].slice.call(document.querySelectorAll('.slide'));
+  var deck=document.getElementById('deck'),bars=document.getElementById('bars');
+  var n=slides.length,cur=-1,url='https://projomia.com/demo/';
+  slides.forEach(function(){bars.appendChild(document.createElement('i')).appendChild(document.createElement('b'))});
+  var barEls=bars.children;
+  function track(name,extra){try{var o={event:name};for(var k in extra)o[k]=extra[k];dataLayer.push(o)}catch(e){}}
+
+  function go(i){
+    i=Math.max(0,Math.min(n-1,i)); if(i===cur)return;
+    var fwd=i>cur;
+    slides.forEach(function(s,k){s.classList.toggle('on',k===i);s.classList.toggle('back',k<i);s.setAttribute('aria-hidden',k!==i)});
+    for(var k=0;k<n;k++)barEls[k].classList.toggle('done',k<=i);
+    var light=slides[i].classList.contains('light');
+    deck.classList.toggle('dark-ui',light);
+    deck.classList.toggle('hide-get',i===0||i===n-1);
+    document.querySelector('.nav [data-go=prev]').disabled=i===0;
+    document.querySelector('.nav [data-go=next]').disabled=i===n-1;
+    cur=i;
+    if(history.replaceState)history.replaceState(null,'',i?'#'+(i+1):location.pathname);
+    track('demo_slide',{slide_index:i+1,slide_title:slides[i].dataset.title});
+    if(i===1&&fwd)showHint();
+  }
+  var hinted=false;
+  function showHint(){if(hinted||window.innerWidth>=820)return;hinted=true;var h=document.getElementById('swipeHint');h.classList.add('show');setTimeout(function(){h.classList.remove('show')},2600)}
+
+  document.addEventListener('click',function(e){
+    var t=e.target.closest('[data-go]');
+    if(!t){
+      if(window.innerWidth<820&&e.target.closest('.slides')&&!e.target.closest('a,button,.pain')&&cur>0)
+        go(e.clientX<window.innerWidth*0.3?cur-1:cur+1);
+      return;
+    }
+    var v=t.getAttribute('data-go');
+    go(v==='next'?cur+1:v==='prev'?cur-1:+v);
+  });
+  document.addEventListener('keydown',function(e){
+    if(e.key==='ArrowRight'||e.key===' '||e.key==='PageDown'){e.preventDefault();go(cur+1)}
+    else if(e.key==='ArrowLeft'||e.key==='PageUp'){e.preventDefault();go(cur-1)}
+    else if(e.key==='Home')go(0);else if(e.key==='End')go(n-1);
+  });
+  var sx=null,sy=0;
+  document.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY},{passive:true});
+  document.addEventListener('touchend',function(e){
+    if(sx===null)return;var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;sx=null;
+    if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.3)go(cur+(dx<0?1:-1));
+  },{passive:true});
+
+  // problem → solution toggles
+  var pains=[].slice.call(document.querySelectorAll('.pain'));
+  pains.forEach(function(p){p.addEventListener('click',function(){
+    p.classList.toggle('fixed');
+    var all=pains.every(function(x){return x.classList.contains('fixed')});
+    document.getElementById('painHint').textContent=all?'That’s Projomia. Let’s look inside →':'Tap each one to see how Projomia fixes it.';
+  })});
+
+  // AI stepper
+  var ai=[
+    ['ai-1-question','Ask in plain words, like “what’s holding up the lobby?”'],
+    ['ai-2-prioritized-sources','Choose which photos, drawings and documents it should look at first.'],
+    ['ai-3-reply','Get an answer built from your own project records.'],
+    ['ai-4-sources','Every answer shows its sources and stays marked unverified until you check it.']
+  ];
+  var aiImg=document.getElementById('aiImg'),aiText=document.getElementById('aiText'),aiBtns=[].slice.call(document.querySelectorAll('#aiSteps button'));
+  ai.forEach(function(a){var im=new Image();im.src='/img/app/'+a[0]+'-640.jpg'});
+  aiBtns.forEach(function(b){b.addEventListener('click',function(e){
+    e.stopPropagation();var i=+b.dataset.i;
+    aiBtns.forEach(function(x){x.classList.toggle('on',x===b)});
+    aiImg.style.opacity=0;setTimeout(function(){aiImg.src='/img/app/'+ai[i][0]+'-640.jpg';aiText.textContent=ai[i][1];aiImg.style.opacity=1},180);
+  })});
+
+  // sharing
+  var shareText='Take a look at Projomia, a free iPhone app for site photos, daily logs and inspections. 60-second demo: '+url;
+  function share(src){
+    track('demo_share',{share_from:src});
+    if(navigator.share){navigator.share({title:'Projomia demo',text:'Take a look at Projomia, a free iPhone app for site photos, daily logs and inspections.',url:url}).catch(function(){});return}
+    location.href='https://wa.me/?text='+encodeURIComponent(shareText);
+  }
+  document.getElementById('shareTop').addEventListener('click',function(e){e.stopPropagation();share('top')});
+  document.getElementById('shareWa').addEventListener('click',function(){
+    track('demo_share',{share_from:'cta_whatsapp'});
+    location.href='https://wa.me/?text='+encodeURIComponent(shareText);
+  });
+  ['getIos','getNav','getAndroid'].forEach(function(id){document.getElementById(id).addEventListener('click',function(){track('demo_download_click',{target:id})})});
+
+  function fromHash(){var h=parseInt((location.hash||'').slice(1),10);go(h>=1&&h<=n?h-1:0)}
+  window.addEventListener('hashchange',fromHash);
+  fromHash();
+})();
+</script>
+</body>
+</html>
