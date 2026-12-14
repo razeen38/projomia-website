@@ -147,7 +147,7 @@
       </ul>
       <p>Your information may therefore be processed outside your country. We use encrypted connections for all transfers.</p>
       <p><strong>Server logs.</strong> The server records requests (time, address path, result and duration) to keep the service running. Your network address is used for rate limits in short-lived counters and is not stored in these logs or with your account, apart from the one-way hash described above.</p>
-      <p><strong>Backups.</strong> The team server’s database is backed up nightly into encrypted backups stored in Cloudflare R2. Backups are kept for up to six months (daily for a week, weekly for a month, monthly for six months), so information deleted from the server, including messages within their 72 hours, can remain in an encrypted backup until that backup expires. Backups are used only to restore the service. Attachments are not in these backups. Until 14 December 2026 the server ran on hardware we operate in Saudi Arabia; a switched-off copy of that server and its encrypted backups is kept there only for recovery and will be deleted when no longer needed.</p>
+      <p><strong>Backups.</strong> The team server’s database is backed up nightly into encrypted backups stored in Cloudflare R2. Each backup is kept for 7 days and then deleted, so information deleted from the server, including a message within its 72 hours, can remain in an encrypted backup for up to 7 more days. Backups are used only to restore the service. Attachments are not in these backups. Until 14 December 2026 the server ran on hardware we operate in Saudi Arabia; a switched-off copy of that server and its encrypted backups is kept there only for recovery and will be deleted when no longer needed.</p>
 
       <h2>How long data is kept</h2>
       <ul>
@@ -159,7 +159,7 @@
         <li>Discussion messages and read receipts: 72 hours at most.</li>
         <li>Encrypted attachments: 72 hours (documents and drawings: 24 hours); file records are removed 7 days later.</li>
         <li>Message reports: until reviewed and resolved.</li>
-        <li>Encrypted server backups: up to six months.</li>
+        <li>Encrypted server backups: 7 days.</li>
         <li>When paid plans start: if a subscription lapses, the team becomes read-only after a 14-day grace period, and its server planner is deleted 90 days after that unless renewed.</li>
       </ul>
 
