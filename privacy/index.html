@@ -34,6 +34,7 @@
       <p class="kicker">Projomia · Privacy policy</p>
       <h1>Your privacy in Projomia.</h1>
       <p>This policy covers every part of Projomia: the apps for iPhone, Mac, Android and Windows; Wi-Fi sync between your own devices; Projomia Team (team accounts, the shared Work Flow planner, discussions and records shared into them); optional Projomia AI; the Mac connection for AI assistants (MCP); and the projomia.com website. It describes how the apps work today. Where a feature is still in testing or not yet available on a platform, this policy says so.</p>
+      <p>Projomia for iPhone is on the App Store and Projomia for Android is in early access on Google Play. Projomia for Mac is waiting for App Store review, and Projomia for Windows is about to be released. This policy already describes how the Mac and Windows apps work, so it applies to them from the day they are available.</p>
       <p>Last updated 14 December 2026. In this policy, “Projomia”, “we” and “us” mean the publisher of the Projomia apps and website.</p>
 
       <h2>In short</h2>
@@ -136,16 +137,17 @@
       </ul>
 
       <h2>Where data is stored and who processes it</h2>
-      <p>The Projomia Team server currently runs on hardware we operate in Saudi Arabia. We plan to move it to Amazon Web Services as the service grows and will update this policy, including the region, before doing so. Projomia uses these service providers only to run the service:</p>
+      <p>The Projomia Team server runs on Amazon Web Services in the Europe (Stockholm) region, in Sweden. Projomia uses these service providers only to run the service:</p>
       <ul>
-        <li><strong>Cloudflare</strong> carries all traffic to the team server (api.projomia.com) and stores encrypted attachments in Cloudflare R2. Cloudflare processes your network address and request data to deliver and protect the connection.</li>
+        <li><strong>Amazon Web Services</strong> hosts the team server and its database in Stockholm, Sweden.</li>
+        <li><strong>Cloudflare</strong> carries all traffic to the team server (api.projomia.com) and stores encrypted attachments and encrypted server backups in Cloudflare R2. Cloudflare processes your network address and request data to deliver and protect the connection.</li>
         <li><strong>Apple</strong> (App Attest, push notifications, App Store) and <strong>Google</strong> (Play Integrity, Firebase Cloud Messaging, Google Play).</li>
         <li><strong>OpenAI</strong>, only if you use optional AI with your own account.</li>
         <li>When paid plans start: <strong>RevenueCat</strong> and <strong>Stripe</strong>.</li>
       </ul>
       <p>Your information may therefore be processed outside your country. We use encrypted connections for all transfers.</p>
       <p><strong>Server logs.</strong> The server records requests (time, address path, result and duration) to keep the service running. Your network address is used for rate limits in short-lived counters and is not stored in these logs or with your account, apart from the one-way hash described above.</p>
-      <p><strong>Backups.</strong> The team server’s database is backed up nightly into encrypted backups. Backups are kept for up to six months (daily for a week, weekly for a month, monthly for six months), so information deleted from the server, including messages within their 72 hours, can remain in an encrypted backup until that backup expires. Backups are used only to restore the service. Attachments are not in these backups.</p>
+      <p><strong>Backups.</strong> The team server’s database is backed up nightly into encrypted backups stored in Cloudflare R2. Backups are kept for up to six months (daily for a week, weekly for a month, monthly for six months), so information deleted from the server, including messages within their 72 hours, can remain in an encrypted backup until that backup expires. Backups are used only to restore the service. Attachments are not in these backups. Until 14 December 2026 the server ran on hardware we operate in Saudi Arabia; a switched-off copy of that server and its encrypted backups is kept there only for recovery and will be deleted when no longer needed.</p>
 
       <h2>How long data is kept</h2>
       <ul>
@@ -176,7 +178,7 @@
       <p>Projomia does not show ads, does not sell or rent personal data, does not track you across other companies’ apps or websites, does not use an advertising identifier, and has no analytics or crash-reporting services in the apps. It does not read your contacts or your whole photo library, and it does not collect your live location.</p>
 
       <h2>Security</h2>
-      <p>All connections to the team server use HTTPS. Team accounts are bound to a key in the device’s secure hardware, so copied app data cannot sign in elsewhere; access tokens last 15 minutes. Attachments are encrypted on your device before upload. The server has no open inbound ports and is reachable only through Cloudflare. Server backups are encrypted. No system is perfectly secure; if a breach affects your personal data, we will notify affected users and authorities as the law requires.</p>
+      <p>All connections to the team server use HTTPS. Team accounts are bound to a key in the device’s secure hardware, so copied app data cannot sign in elsewhere; access tokens last 15 minutes. Attachments are encrypted on your device before upload. The server runs on an encrypted disk, has no open inbound ports and is reachable only through Cloudflare. Server backups are encrypted. No system is perfectly secure; if a breach affects your personal data, we will notify affected users and authorities as the law requires.</p>
 
       <h2>Age</h2>
       <p>Projomia is a professional tool for construction and site teams and is intended for people aged 18 and over. We do not knowingly collect data from children.</p>
