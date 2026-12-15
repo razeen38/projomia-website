@@ -21,11 +21,11 @@
 - [Construction delay example](https://projomia.com/decision-lab.html): three ways to respond to a late delivery, fictional data
 - [Support](https://projomia.com/support/) · [Privacy](https://projomia.com/privacy/)
 
-## Availability (checked against the App Store, 30 Nov 2026)
-- iPhone: free on the App Store, version 1.0.3, requires iOS 26 or later. No Projomia subscription, ads or tracking. App Store name: "Projomia: Site Photos & Logs". https://apps.apple.com/app/projomia/id6833906753
+## Availability (checked against the App Store, 15 Dec 2026)
+- iPhone: free on the App Store, version 1.0.5 (15 Dec 2026), requires iOS 26 or later. No Projomia subscription, ads or tracking. App Store name: "Projomia: Site Photos & Logs". https://apps.apple.com/app/projomia/id6833906753
 - Android: early access by request: email support@projomia.com with your Google Play email. No AI on Android.
 - Mac: not yet available.
-- Language: English.
+- Languages: English and Arabic.
 
 ## Features (names as used in the app)
 - Photos: take or import site photos into a project and area; folders, visit dates, notes beside each photo; share stamped or original copies.
@@ -35,7 +35,8 @@
 - Inspections: checklists by location with Pass, Issue or N/A, comments and photos.
 - Overview, "Needs your attention" and Focus: what is blocked or overdue and the next action.
 - Projomia AI (optional): uses your own OpenAI API key or ChatGPT sign-in; you start each request and can prioritize photos, drawings and documents, and Send lets it read the project for that question; replies are saved as unverified until you check them; OpenAI bills API usage.
-- Records stay in a local library on the iPhone. No Projomia account or server in this release. Capture, notes, Planner, Journal and Daily Log work offline.
+- Projomia Team (optional, iPhone from 1.0.5): a shared Work Flow planner and team discussions with people you invite, through the Projomia Team server (AWS, Stockholm). Device-based account with no email or password. Team is currently free.
+- Records stay in a local library on the iPhone and are never uploaded to Projomia; only what you share in Team passes through its server. No sign-up. Capture, notes, Planner, Journal and Daily Log work offline.
 
 ## Contact
 - support@projomia.com
