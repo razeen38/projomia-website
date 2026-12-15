@@ -1,0 +1,17 @@
+/* Projomia v2 — light layer for the interactive demo pages (loaded after each page's own styles) */
+body.demo{background:#13251c;font-family:Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+body.demo>header{background:#13251c;border-bottom:1px solid #ffffff1a;position:sticky;top:0;z-index:20}
+body.demo>header>a:first-child,body.demo>header>a:first-child strong,body.demo>header>strong:first-child{font:800 21px/1 Archivo,Inter,sans-serif;font-stretch:112%;color:#fff;text-decoration:none}
+body.demo>header>a:first-child::before,body.demo>header>strong:first-child::before{content:"";display:inline-block;width:30px;height:30px;margin-inline-end:10px;vertical-align:middle;border-radius:7px;background:url(/img/logo-96.png) center/cover}
+body.demo>header span a{color:#d4e2d9;text-decoration:none;font-size:15px}
+body.demo>header span a:hover{color:#fff}
+body.demo h1,body.demo h2{font-family:Archivo,Inter,sans-serif;font-stretch:112%;font-weight:800;letter-spacing:-.01em}
+body.demo h1 em,body.demo h2 em{font-style:normal}
+body.demo .eyebrow{letter-spacing:.04em}
+body.demo :focus-visible{outline:3px solid #ff5b1f;outline-offset:3px}
+.floating-contact .float-apple,.floating-contact .float-play{background:#13251c;border:1px solid #ffffff33}
+.floating-contact a:focus-visible{outline:3px solid #ff5b1f}
+html[dir=rtl] body.demo,html[dir=rtl] body.demo *:not(code){font-family:"IBM Plex Sans Arabic",Inter,Tahoma,sans-serif!important}
+html[dir=rtl] body.demo>header>a:first-child{font-family:Archivo,Inter,sans-serif!important}
+html[dir=rtl] body.demo :is(h1,h2,h3){font-family:"IBM Plex Sans Arabic",sans-serif!important;font-weight:700;font-stretch:100%;line-height:1.35!important}
+html[dir=rtl] .floating-contact{right:auto;left:max(16px,env(safe-area-inset-left))}
