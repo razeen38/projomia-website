@@ -1,0 +1,485 @@
+{
+  "schemaVersion": 1,
+  "verifiedOn": "2026-12-20",
+  "name": "Projomia",
+  "website": "https://projomia.com/",
+  "evaluationUrl": {
+    "en": "https://projomia.com/product-evaluation/",
+    "ar": "https://projomia.com/ar/product-evaluation/"
+  },
+  "contactEmail": "support@projomia.com",
+  "languages": [
+    "en",
+    "ar"
+  ],
+  "positioning": {
+    "en": "Construction app for site photos, daily logs and project context.",
+    "ar": "تطبيق إنشاءات لصور الموقع والسجلات اليومية وسياق المشروع."
+  },
+  "description": {
+    "en": "Free construction app for iPhone for site photos, daily logs, inspections and project context, with optional Team collaboration and OpenAI-powered assistance.",
+    "ar": "تطبيق إنشاءات مجاني لأجهزة iPhone لصور الموقع والسجلات اليومية والفحوصات وسياق المشروع، مع تعاون اختياري عبر Team ومساعدة اختيارية عبر OpenAI."
+  },
+  "audience": {
+    "en": "Site engineers, civil engineers, contractors and project managers",
+    "ar": "مهندسو الموقع والمهندسون المدنيون والمقاولون ومديرو المشاريع"
+  },
+  "platforms": [
+    {
+      "id": "iphone",
+      "name": {
+        "en": "iPhone",
+        "ar": "iPhone"
+      },
+      "detail": {
+        "en": "Public App Store release. Requires iOS 26 or later. The app is free and available in English and Arabic. Core workflows, optional Projomia Team and optional Projomia AI are available.",
+        "ar": "إصدار عام على App Store يتطلب iOS 26 أو أحدث. التطبيق مجاني ومتاح بالإنجليزية والعربية. تتوفر الوظائف الأساسية وProjomia Team وProjomia AI الاختياريان."
+      },
+      "sources": [
+        "apple",
+        "apple-metadata",
+        "privacy"
+      ],
+      "status": "public",
+      "minimumOSVersion": "26.0",
+      "version": "1.0.5",
+      "storeName": "Projomia: Site Photos & Logs",
+      "storeUrl": "https://apps.apple.com/app/projomia/id6833906753",
+      "downloadPrice": {
+        "amount": 0,
+        "currency": "USD"
+      },
+      "appStoreReleaseDate": "2026-12-15"
+    },
+    {
+      "id": "android",
+      "name": {
+        "en": "Android",
+        "ar": "أندرويد"
+      },
+      "detail": {
+        "en": "Google Play closed testing by invitation. Request access using the email registered with Google Play. Local records and Team are available to testers. Projomia AI is unavailable. Wi-Fi library sync and other capabilities depend on the test build.",
+        "ar": "اختبار مغلق على Google Play بالدعوة. اطلب الوصول باستخدام البريد المسجّل في Google Play. تتوفر السجلات المحلية وTeam للمختبرين. لا يتوفر Projomia AI. تعتمد مزامنة المكتبة عبر Wi-Fi والوظائف الأخرى على إصدار الاختبار."
+      },
+      "sources": [
+        "android-test",
+        "privacy",
+        "support"
+      ],
+      "status": "closed_testing"
+    },
+    {
+      "id": "mac",
+      "name": {
+        "en": "Mac",
+        "ar": "Mac"
+      },
+      "detail": {
+        "en": "A desktop build exists. Public availability on the Mac App Store was not confirmed. The privacy policy describes optional local Wi-Fi sync and MCP on supported desktop builds.",
+        "ar": "توجد نسخة لسطح المكتب. لم يتأكد توفرها العام على Mac App Store. تشرح سياسة الخصوصية المزامنة المحلية الاختيارية عبر Wi-Fi واتصال MCP على إصدارات سطح المكتب المدعومة."
+      },
+      "sources": [
+        "mac-lookup",
+        "privacy"
+      ],
+      "status": "public_release_unconfirmed"
+    },
+    {
+      "id": "windows",
+      "name": {
+        "en": "Windows",
+        "ar": "Windows"
+      },
+      "detail": {
+        "en": "A desktop build exists. Public Microsoft Store availability was not confirmed. Desktop functionality varies by build.",
+        "ar": "توجد نسخة لسطح المكتب. لم يتأكد توفرها العام على Microsoft Store. تختلف الوظائف حسب الإصدار."
+      },
+      "sources": [
+        "privacy"
+      ],
+      "status": "public_release_unconfirmed"
+    }
+  ],
+  "features": [
+    {
+      "id": "photos",
+      "name": {
+        "en": "Site photo documentation",
+        "ar": "توثيق الموقع بالصور"
+      },
+      "detail": {
+        "en": "Capture or import photos into projects and areas. Browse by folder and date, add notes and share stamped or original copies.",
+        "ar": "التقط الصور أو استوردها إلى المشاريع والمناطق. تصفّحها حسب المجلد والتاريخ، وأضف الملاحظات وشارك نسخاً مختومة أو أصلية."
+      },
+      "sources": [
+        "apple",
+        "guide"
+      ]
+    },
+    {
+      "id": "daily-log",
+      "name": {
+        "en": "Daily Log",
+        "ar": "السجل اليومي"
+      },
+      "detail": {
+        "en": "Record crew, site progress and progress by activity alongside the work it documents.",
+        "ar": "سجّل الطاقم وتقدم الموقع والتقدم حسب النشاط إلى جانب العمل الذي يوثّقه السجل."
+      },
+      "sources": [
+        "apple",
+        "guide"
+      ]
+    },
+    {
+      "id": "work-flow",
+      "name": {
+        "en": "Work Flow",
+        "ar": "سير العمل"
+      },
+      "detail": {
+        "en": "Track activities, areas, responsibilities, prerequisites, progress and blockers. Overview and Focus help identify what needs attention.",
+        "ar": "تابع الأنشطة والمناطق والمسؤوليات والمتطلبات السابقة والتقدم والعوائق. تساعدك النظرة العامة والتركيز على تحديد ما يحتاج إلى اهتمام."
+      },
+      "sources": [
+        "apple",
+        "guide"
+      ]
+    },
+    {
+      "id": "journal",
+      "name": {
+        "en": "Journal and Library",
+        "ar": "اليوميات والمكتبة"
+      },
+      "detail": {
+        "en": "Keep decisions, issues, notes, drawings and documents with the relevant project and work.",
+        "ar": "احفظ القرارات والمشكلات والملاحظات والرسومات والمستندات مع المشروع والعمل المعني."
+      },
+      "sources": [
+        "apple",
+        "guide"
+      ]
+    },
+    {
+      "id": "inspections",
+      "name": {
+        "en": "Inspections",
+        "ar": "الفحوصات"
+      },
+      "detail": {
+        "en": "Run checklists by location and attach comments, photos and documents to individual checks.",
+        "ar": "نفّذ قوائم فحص حسب الموقع وأرفق التعليقات والصور والمستندات ببنود الفحص."
+      },
+      "sources": [
+        "apple"
+      ]
+    },
+    {
+      "id": "offline",
+      "name": {
+        "en": "Offline work and backups",
+        "ar": "العمل دون اتصال والنسخ الاحتياطي"
+      },
+      "detail": {
+        "en": "Use local capture, browsing, notes, Work Flow, Journal and Daily Log offline. Export or back up the local library before removing the app or replacing a device.",
+        "ar": "استخدم الالتقاط والتصفح والملاحظات وسير العمل واليوميات والسجل اليومي دون اتصال. صدّر المكتبة المحلية أو انسخها احتياطياً قبل حذف التطبيق أو استبدال الجهاز."
+      },
+      "sources": [
+        "apple",
+        "privacy",
+        "support"
+      ]
+    }
+  ],
+  "pricing": [
+    {
+      "id": "core",
+      "name": {
+        "en": "iPhone app and core use",
+        "ar": "تطبيق iPhone والاستخدام الأساسي"
+      },
+      "detail": {
+        "en": "Free to download. Core local use requires neither a Projomia subscription nor a Team account. The app has no ads or cross-app tracking.",
+        "ar": "التنزيل مجاني. لا يتطلب الاستخدام المحلي الأساسي اشتراكاً في Projomia أو حساب Team. لا يعرض التطبيق إعلانات ولا يتتبعك عبر التطبيقات."
+      },
+      "sources": [
+        "apple",
+        "apple-metadata",
+        "privacy"
+      ]
+    },
+    {
+      "id": "team",
+      "name": {
+        "en": "Projomia Team",
+        "ar": "Projomia Team"
+      },
+      "detail": {
+        "en": "Currently free. Plans can have different shared upload allowances. Check Plan & Usage in the app for your workspace’s current plan and allowance.",
+        "ar": "مجاني حالياً. قد تختلف حصص الرفع المشترك حسب الخطة. راجع «الخطة والاستخدام» في التطبيق لمعرفة خطة مساحة عملك وحصتها الحالية."
+      },
+      "sources": [
+        "privacy"
+      ],
+      "billingCurrentlyEnforced": false
+    },
+    {
+      "id": "ai",
+      "name": {
+        "en": "Optional AI costs",
+        "ar": "تكلفة الذكاء الاصطناعي الاختياري"
+      },
+      "detail": {
+        "en": "OpenAI bills API key usage separately. ChatGPT sign-in depends on account eligibility and supported access. The free app does not include an OpenAI subscription or API allowance.",
+        "ar": "تحاسب OpenAI على استخدام مفتاح API بشكل منفصل. يعتمد تسجيل الدخول عبر ChatGPT على أهلية الحساب وتوافر الخدمة. لا يشمل التطبيق المجاني اشتراك OpenAI أو حصة لاستخدام API."
+      },
+      "sources": [
+        "apple",
+        "openai-pricing"
+      ]
+    }
+  ],
+  "collaboration": [
+    {
+      "id": "shared-planning",
+      "name": {
+        "en": "Invite-only shared Work Flow",
+        "ar": "سير عمل مشترك بالدعوة"
+      },
+      "detail": {
+        "en": "Team uses an account tied to the device. People join by invite and can have different roles. The server retains the shared Work Flow and its change history while the team exists. Joining with an existing project can replace its planner after a warning.",
+        "ar": "يستخدم Team حساباً مرتبطاً بالجهاز. ينضم الأشخاص بالدعوة ويمكن أن تختلف أدوارهم. يحتفظ الخادم بسير العمل المشترك وسجل تعديلاته ما دام الفريق قائماً. قد يؤدي الانضمام بمشروع قائم إلى استبدال مخطّطه بعد تنبيهك."
+      },
+      "sources": [
+        "apple",
+        "privacy"
+      ],
+      "invitationRequired": true
+    },
+    {
+      "id": "discussions",
+      "name": {
+        "en": "Discussions and selected records",
+        "ar": "النقاشات والسجلات المحددة"
+      },
+      "detail": {
+        "en": "Team needs internet access to exchange updates. Members can send messages and share selected records. Recipients choose which attachments to download and which records to save to their own library. Saved copies can outlast delivery expiry.",
+        "ar": "يحتاج Team إلى اتصال بالإنترنت لتبادل التحديثات. يمكن للأعضاء إرسال الرسائل ومشاركة سجلات محددة. يختار المستلمون المرفقات التي ينزّلونها والسجلات التي يحفظونها في مكتبتهم. قد تبقى النسخ المحفوظة بعد انتهاء مدة الإتاحة."
+      },
+      "sources": [
+        "apple",
+        "privacy"
+      ],
+      "attachmentDownloadsAutomatic": false
+    }
+  ],
+  "aiIntegrations": [
+    {
+      "id": "openai",
+      "name": {
+        "en": "Projomia AI on iPhone",
+        "ar": "Projomia AI على iPhone"
+      },
+      "detail": {
+        "en": "Connect your own OpenAI API key or use ChatGPT sign-in where supported. Sending a question authorizes retrieval of relevant project context and may include originals. Prioritizing sources guides retrieval. Replies stay unverified until checked against project records.",
+        "ar": "اربط مفتاح OpenAI API الخاص بك أو سجّل الدخول عبر ChatGPT حيث يتوفر. إرسال السؤال يأذن باسترجاع سياق المشروع ذي الصلة وقد يشمل النسخ الأصلية. ترتيب أولوية المصادر يوجّه الاسترجاع. تبقى الردود غير متحقّق منها حتى تراجعها مقابل سجلات المشروع."
+      },
+      "sources": [
+        "apple",
+        "privacy",
+        "ai-guide"
+      ],
+      "provider": "OpenAI",
+      "credentialOptions": [
+        "openai_api_key",
+        "chatgpt_sign_in"
+      ]
+    },
+    {
+      "id": "mcp",
+      "name": {
+        "en": "Desktop MCP connections",
+        "ar": "اتصالات MCP على سطح المكتب"
+      },
+      "detail": {
+        "en": "MCP is separate from in-app Projomia AI. The privacy policy documents opt-in access to selected projects on supported desktop builds, including connections to Claude, ChatGPT, Gemini or other configured clients on Mac. Public desktop availability remains unconfirmed. MCP is not a released iPhone or Android feature.",
+        "ar": "اتصال MCP مستقل عن Projomia AI داخل التطبيق. تشرح سياسة الخصوصية الوصول الاختياري إلى المشاريع المحددة في إصدارات سطح المكتب المدعومة، بما في ذلك Claude وChatGPT وGemini أو أدوات أخرى على Mac. لم يتأكد توفر إصدارات سطح المكتب للعامة. لا يتوفر MCP في إصدارات iPhone أو أندرويد."
+      },
+      "sources": [
+        "privacy"
+      ]
+    }
+  ],
+  "privacy": [
+    {
+      "id": "local",
+      "name": {
+        "en": "Device-local library",
+        "ar": "مكتبة محلية على الجهاز"
+      },
+      "detail": {
+        "en": "Unshared project records stay in the app on the device. Projomia Team stores a shared planner and transfers content you choose to share. Team is not a cloud backup of the full library.",
+        "ar": "تبقى سجلات المشروع غير المشتركة داخل التطبيق على الجهاز. يخزّن Projomia Team مخطّطاً مشتركاً وينقل المحتوى الذي تختار مشاركته. لا يوفّر Team نسخة احتياطية سحابية للمكتبة كاملة."
+      },
+      "sources": [
+        "privacy"
+      ]
+    },
+    {
+      "id": "hosting",
+      "name": {
+        "en": "Team hosting and retention",
+        "ar": "استضافة Team وفترات الاحتفاظ"
+      },
+      "detail": {
+        "en": "The Team server and database are hosted in AWS Stockholm, Sweden. Cloudflare handles traffic and stores encrypted attachments and backups. Messages are available for up to 72 hours. Download windows are 24 hours for documents and drawings and 72 hours for photos and voice notes. Encrypted database backups are kept for 7 days.",
+        "ar": "يُستضاف خادم Team وقاعدة بياناته في AWS في ستوكهولم بالسويد. تمر الاتصالات عبر Cloudflare التي تخزّن المرفقات والنسخ الاحتياطية المشفّرة. تبقى الرسائل متاحة حتى 72 ساعة. تتاح المستندات والرسومات للتنزيل 24 ساعة والصور والملاحظات الصوتية 72 ساعة. تُحفظ النسخ الاحتياطية المشفّرة لقاعدة البيانات 7 أيام."
+      },
+      "sources": [
+        "privacy"
+      ],
+      "teamDatabaseHostRegion": "eu-north-1",
+      "messageAvailabilityHours": 72,
+      "attachmentDownloadWindowHours": {
+        "documentsAndDrawings": 24,
+        "photosAndVoiceNotes": 72
+      },
+      "encryptedDatabaseBackupRetentionDays": 7
+    },
+    {
+      "id": "sharing",
+      "name": {
+        "en": "Sharing and deletion controls",
+        "ar": "ضوابط المشاركة والحذف"
+      },
+      "detail": {
+        "en": "Team attachments are encrypted on the device before upload. Shared planner and message text are protected in transit and at rest. They are not end-to-end encrypted. Team photo shares strip GPS. AI sends context directly to OpenAI, and exact originals can carry embedded GPS. See the privacy policy for account deletion and data export.",
+        "ar": "تُشفَّر مرفقات Team على الجهاز قبل الرفع. تُحمى بيانات المخطّط المشترك ونصوص الرسائل أثناء النقل والتخزين، ولا تُشفَّر من طرف إلى طرف. تُزال بيانات GPS من الصور المشتركة عبر Team. يرسل الذكاء الاصطناعي السياق مباشرة إلى OpenAI، وقد تحتوي النسخ الأصلية على بيانات GPS مضمّنة. راجع سياسة الخصوصية لحذف الحساب وتصدير البيانات."
+      },
+      "sources": [
+        "privacy",
+        "apple"
+      ],
+      "teamPhotoShareStripsGps": true,
+      "teamPlannerAndMessageTextEndToEndEncrypted": false
+    }
+  ],
+  "limitations": [
+    {
+      "id": "scope",
+      "name": {
+        "en": "Field documentation and coordination scope",
+        "ar": "نطاق توثيق الموقع وتنسيق العمل"
+      },
+      "detail": {
+        "en": "Use dedicated tools for estimating, budgets, invoicing, CAD/BIM authoring and master project scheduling.",
+        "ar": "استخدم أدوات متخصصة للتقدير والميزانيات والفوترة وتأليف نماذج CAD/BIM والجدولة الرئيسية للمشروع."
+      },
+      "sources": [
+        "project-management"
+      ]
+    },
+    {
+      "id": "parity",
+      "name": {
+        "en": "Connectivity and platform differences",
+        "ar": "الاتصال والاختلافات بين المنصات"
+      },
+      "detail": {
+        "en": "Team and AI require connectivity for online actions. Android is an invitation-only test and feature parity varies by build. Verify device support before standardizing on a mixed-platform rollout.",
+        "ar": "يتطلب Team والذكاء الاصطناعي اتصالاً لتنفيذ العمليات عبر الإنترنت. اختبار أندرويد بالدعوة وتختلف الميزات حسب الإصدار. تحقّق من دعم الأجهزة قبل اعتماد التطبيق عبر منصات متعددة."
+      },
+      "sources": [
+        "apple",
+        "android-test",
+        "privacy",
+        "support"
+      ]
+    }
+  ],
+  "evidence": {
+    "apple": {
+      "url": "https://apps.apple.com/app/projomia/id6833906753",
+      "label": {
+        "en": "Apple App Store listing and version history",
+        "ar": "صفحة App Store وسجل الإصدارات"
+      }
+    },
+    "apple-metadata": {
+      "url": "https://itunes.apple.com/lookup?id=6833906753&country=us",
+      "label": {
+        "en": "Apple storefront release metadata",
+        "ar": "بيانات الإصدار في متجر Apple"
+      }
+    },
+    "android-test": {
+      "url": "https://play.google.com/apps/testing/com.razeen.projomia",
+      "label": {
+        "en": "Google Play testing access",
+        "ar": "الوصول إلى اختبار Google Play"
+      }
+    },
+    "mac-lookup": {
+      "url": "https://itunes.apple.com/lookup?id=6839971148&country=us",
+      "label": {
+        "en": "Apple Mac storefront lookup",
+        "ar": "التحقق من إصدار Mac في متجر Apple"
+      }
+    },
+    "privacy": {
+      "url": {
+        "en": "https://projomia.com/privacy/",
+        "ar": "https://projomia.com/ar/privacy/"
+      },
+      "label": {
+        "en": "Projomia privacy policy",
+        "ar": "سياسة خصوصية Projomia"
+      }
+    },
+    "support": {
+      "url": {
+        "en": "https://projomia.com/support/",
+        "ar": "https://projomia.com/ar/support/"
+      },
+      "label": {
+        "en": "Projomia support and Android access",
+        "ar": "دعم Projomia والوصول إلى أندرويد"
+      }
+    },
+    "guide": {
+      "url": {
+        "en": "https://projomia.com/how-to-use-projomia/",
+        "ar": "https://projomia.com/ar/how-to-use-projomia/"
+      },
+      "label": {
+        "en": "First project guide",
+        "ar": "دليل المشروع الأول"
+      }
+    },
+    "ai-guide": {
+      "url": {
+        "en": "https://projomia.com/ai-project-memory/",
+        "ar": "https://projomia.com/ar/ai-project-memory/"
+      },
+      "label": {
+        "en": "Projomia AI walkthrough",
+        "ar": "شرح استخدام Projomia AI"
+      }
+    },
+    "openai-pricing": {
+      "url": "https://openai.com/api/pricing/",
+      "label": {
+        "en": "OpenAI API pricing",
+        "ar": "أسعار واجهة OpenAI API"
+      }
+    },
+    "project-management": {
+      "url": "https://projomia.com/construction-project-management-app/",
+      "label": {
+        "en": "Field project management scope (English)",
+        "ar": "نطاق إدارة المشروع الميداني (بالإنجليزية)"
+      }
+    }
+  }
+}

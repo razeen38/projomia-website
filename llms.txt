@@ -1,5 +1,12 @@
 # Projomia
-> Construction app for site photos, daily logs and project context. Free on iPhone (iOS 26 or later). Site engineers, civil engineers, contractors and project managers keep site photos, drawings, notes and daily logs together in one project, find what changed on site, coordinate the next step, and can optionally ask AI about the project using their own OpenAI connection.
+> Construction app for site photos, daily logs and project context. Free construction app for iPhone for site photos, daily logs, inspections and project context, with optional Team collaboration and OpenAI-powered assistance.
+
+Product facts checked 2026-12-20.
+
+## Product evaluation
+- [Evaluate Projomia](https://projomia.com/product-evaluation/)
+- [تقييم Projomia](https://projomia.com/ar/product-evaluation/)
+- [Authoritative product facts (JSON)](https://projomia.com/product-facts.json)
 
 ## Start here
 - [Home](https://projomia.com/): what Projomia does and how to get it
@@ -21,22 +28,33 @@
 - [Construction delay example](https://projomia.com/decision-lab.html): three ways to respond to a late delivery, fictional data
 - [Support](https://projomia.com/support/) · [Privacy](https://projomia.com/privacy/)
 
-## Availability (checked against the App Store, 15 Dec 2026)
-- iPhone: free on the App Store, version 1.0.5 (15 Dec 2026), requires iOS 26 or later. No Projomia subscription, ads or tracking. App Store name: "Projomia: Site Photos & Logs". https://apps.apple.com/app/projomia/id6833906753
-- Android: early access by request: email support@projomia.com with your Google Play email. No AI on Android.
-- Mac: not yet available.
-- Languages: English and Arabic.
+## Platforms and availability
+- iPhone: Public App Store release. Requires iOS 26 or later. The app is free and available in English and Arabic. Core workflows, optional Projomia Team and optional Projomia AI are available.
+- Android: Google Play closed testing by invitation. Request access using the email registered with Google Play. Local records and Team are available to testers. Projomia AI is unavailable. Wi-Fi library sync and other capabilities depend on the test build.
+- Mac: A desktop build exists. Public availability on the Mac App Store was not confirmed. The privacy policy describes optional local Wi-Fi sync and MCP on supported desktop builds.
+- Windows: A desktop build exists. Public Microsoft Store availability was not confirmed. Desktop functionality varies by build.
 
-## Features (names as used in the app)
-- Photos: take or import site photos into a project and area; folders, visit dates, notes beside each photo; share stamped or original copies.
-- Work (Planner / Work Flow): activities, areas, contractors, status (active, ready, completed, blocked) and blockers.
-- Daily Log: progress, crew on site and progress per activity, linked to the work.
-- Journal: progress, decisions and issues, tagged to activities and areas.
-- Inspections: checklists by location with Pass, Issue or N/A, comments and photos.
-- Overview, "Needs your attention" and Focus: what is blocked or overdue and the next action.
-- Projomia AI (optional): uses your own OpenAI API key or ChatGPT sign-in; you start each request and can prioritize photos, drawings and documents, and Send lets it read the project for that question; replies are saved as unverified until you check them; OpenAI bills API usage.
-- Projomia Team (optional, iPhone from 1.0.5): a shared Work Flow planner and team discussions with people you invite, through the Projomia Team server (AWS, Stockholm). Device-based account with no email or password. Team is currently free.
-- Records stay in a local library on the iPhone and are never uploaded to Projomia; only what you share in Team passes through its server. No sign-up. Capture, notes, Planner, Journal and Daily Log work offline.
+## Pricing and accounts
+- iPhone app and core use: Free to download. Core local use requires neither a Projomia subscription nor a Team account. The app has no ads or cross-app tracking.
+- Projomia Team: Currently free. Plans can have different shared upload allowances. Check Plan & Usage in the app for your workspace’s current plan and allowance.
+- Optional AI costs: OpenAI bills API key usage separately. ChatGPT sign-in depends on account eligibility and supported access. The free app does not include an OpenAI subscription or API allowance.
+
+## Team collaboration
+- Invite-only shared Work Flow: Team uses an account tied to the device. People join by invite and can have different roles. The server retains the shared Work Flow and its change history while the team exists. Joining with an existing project can replace its planner after a warning.
+- Discussions and selected records: Team needs internet access to exchange updates. Members can send messages and share selected records. Recipients choose which attachments to download and which records to save to their own library. Saved copies can outlast delivery expiry.
+
+## AI integrations
+- Projomia AI on iPhone: Connect your own OpenAI API key or use ChatGPT sign-in where supported. Sending a question authorizes retrieval of relevant project context and may include originals. Prioritizing sources guides retrieval. Replies stay unverified until checked against project records.
+- Desktop MCP connections: MCP is separate from in-app Projomia AI. The privacy policy documents opt-in access to selected projects on supported desktop builds, including connections to Claude, ChatGPT, Gemini or other configured clients on Mac. Public desktop availability remains unconfirmed. MCP is not a released iPhone or Android feature.
+
+## Privacy and data handling
+- Device-local library: Unshared project records stay in the app on the device. Projomia Team stores a shared planner and transfers content you choose to share. Team is not a cloud backup of the full library.
+- Team hosting and retention: The Team server and database are hosted in AWS Stockholm, Sweden. Cloudflare handles traffic and stores encrypted attachments and backups. Messages are available for up to 72 hours. Download windows are 24 hours for documents and drawings and 72 hours for photos and voice notes. Encrypted database backups are kept for 7 days.
+- Sharing and deletion controls: Team attachments are encrypted on the device before upload. Shared planner and message text are protected in transit and at rest. They are not end-to-end encrypted. Team photo shares strip GPS. AI sends context directly to OpenAI, and exact originals can carry embedded GPS. See the privacy policy for account deletion and data export.
+
+## Limitations
+- Field documentation and coordination scope: Use dedicated tools for estimating, budgets, invoicing, CAD/BIM authoring and master project scheduling.
+- Connectivity and platform differences: Team and AI require connectivity for online actions. Android is an invitation-only test and feature parity varies by build. Verify device support before standardizing on a mixed-platform rollout.
 
 ## Contact
 - support@projomia.com
