@@ -163,6 +163,10 @@ footer small{display:block;color:#7f958a;font-size:13px}
 .doc li{margin:.35em 0}
 .doc li::marker{color:var(--o)}
 .doc strong{color:var(--ink)}
+.evaluation-page .top .btn.o{color:var(--ink)}
+.evaluation dl{max-width:72ch}
+.evaluation dt{margin-top:1em}
+.evaluation dd{margin-inline-start:0}
 .doc code{font-size:.9em;background:var(--mint);padding:1px 5px;border-radius:4px}
 .doc .note,.doc .qbox{background:var(--mint);border:0;border-inline-start:4px solid var(--o);border-radius:10px;padding:14px 18px;margin:18px 0}
 .doc section.card{background:var(--mint);border:0;border-radius:16px;padding:8px 24px 20px;margin-top:28px}

@@ -17,7 +17,6 @@ User-agent: Meta-ExternalAgent
 User-agent: DuckAssistBot
 User-agent: MistralAI-User
 User-agent: CCBot
-Allow: /
 Disallow: /app-store/
 Disallow: /README.md
 
