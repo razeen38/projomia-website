@@ -32,7 +32,7 @@
 <div class="wrap">
       <p>This policy covers every part of Projomia: the apps for iPhone, Mac, Android and Windows; Wi-Fi sync between your own devices; Projomia Team (team accounts, the shared Work Flow planner, discussions and records shared into them); optional Projomia AI; the Mac and Windows connection for AI assistants (MCP); and the projomia.com website. The data practices below apply when a feature is available in your version and you use it.</p>
       <p>Projomia for iPhone is available on the App Store. Android is distributed through Google Play testing. Public Mac App Store and Microsoft Store availability have not been confirmed. Test builds can include features ahead of the store release.</p>
-      <p>Last updated 14 December 2026. In this policy, “Projomia”, “we” and “us” mean Razeen Abdul Rahiman, the publisher of the Projomia apps and website.</p>
+      <p>Last updated 25 December 2026. In this policy, “Projomia”, “we” and “us” mean Razeen Abdul Rahiman, the publisher of the Projomia apps and website.</p>
 
       <h2>In short</h2>
       <ul>
@@ -79,13 +79,17 @@
       <p>Team discussions are like a group chat for the project. The server stores each discussion’s title, status, the planner items it is linked to and who it is visible to (everyone in the team or selected members). Message text and attachment references are available from the Team service for <strong>up to 72 hours</strong>. Scheduled cleanup removes expired messages. Attached files have their own expiry times below. A member who joins later can see messages that are still within those 72 hours.</p>
       <p>To show ticks and “Seen by”, the server records when each message was delivered to and read by each recipient, and members can see this in Message info. The app also keeps a copy of discussions on your device so you can read them offline; that copy stays until you delete it or remove the app.</p>
       <p><strong>Attachments</strong> (photos, voice notes, PDFs and office documents, drawings) are encrypted on your device with a new key for each file before upload. Photos are resized for sharing. Cloudflare R2 stores the encrypted files. Downloads expire after 24 hours for documents and drawings and after 72 hours for photos and voice notes. Scheduled cleanup removes expired files. After that a member can ask the sender to share it again. The file key travels inside the message. Message text is currently protected in transit and on disk, but not yet end-to-end encrypted, so it can be read by the Projomia server while it is held. End-to-end encryption of messages is planned; we will update this policy when it is available.</p>
-      <p>The server also counts how many bytes each team owner’s teams upload and download each month, for transfer allowances.</p>
       <p><strong>Reporting.</strong> Any member who can see a message can report it. A report sends us a copy of that message as it appears on the reporter’s device, with the reporter, sender and team. Reports are kept until they are reviewed and resolved.</p>
 
       <h3>Sharing records in a discussion</h3>
       <p>You can share photos, notes, journal entries, daily logs, documents, drawings and inspections from your library into a discussion. Before sending, you review each record, choose which planner places to include, and choose which linked records to include; linked records are off until you tick them. A share contains a copy of each record’s text, its attachments (encrypted as above) and the planner places you included.</p>
       <p>Each recipient chooses whether to save a copy to their own project and where to file it. A saved copy becomes part of that person’s own library on their device, marked “From &lt;your name&gt;”, and stays there after the message expires from the server. We cannot recall copies others have saved or downloaded. Think about who can see a discussion before sharing; a discussion limited to selected members is delivered only to them.</p>
       <p>Photographs shared in a discussion are resized and keep only their orientation and capture date; GPS location and camera details are always removed. Documents and drawings are sent as the original file, including anything stored inside it.</p>
+
+      <h3 id="usage-counts">Usage counts</h3>
+      <p>The Projomia Team server counts how the service is used so that we can apply transfer allowances, understand running costs, and find and fix problems. It counts how many bytes each team owner’s teams upload and download each month. For each team it also records, by the minute: how many text messages were sent and their total size, how many planner changes were made, and how many bytes were uploaded or offered for download. Each of these counts is stored with the team, its plan and the random account identifier of the team’s owner at that time.</p>
+      <p>To count active devices, the server also stores a coded mark when a device sends a text message, changes the planner or completes an upload. The mark is made from the device identifier with a secret key and does not contain your name. It is not anonymous: we hold the key, so it is personal data and we treat it that way.</p>
+      <p>These counts never contain message text, file names, file contents, project names or your location. They are made on our server, not by an analytics service in the app. They are not used for advertising and are not shared with anyone other than the providers that host the server and its backups.</p>
 
       <h3>Notifications</h3>
       <p>If you allow notifications, new messages and assignments are delivered through Apple Push Notification service or Google Firebase Cloud Messaging. A notification shows the sender’s name and designation and the discussion title, never the message text. Apple and Google process the notification token and delivery under their own policies.</p>
@@ -160,6 +164,8 @@
         <li>Discussion messages and read receipts: available from the service for up to 72 hours. Scheduled cleanup removes expired data.</li>
         <li>Encrypted attachments: downloads expire after 24 hours for documents and drawings or 72 hours for photos and voice notes. Scheduled cleanup removes expired files and keeps file records for seven more days.</li>
         <li>Message reports: until reviewed and resolved.</li>
+        <li>Usage counts: until the team is deleted.</li>
+        <li>Coded device activity marks: about 40 days, or until the team is deleted if that is sooner.</li>
         <li>Encrypted server backups: 7 days.</li>
         <li>When paid plans start: if a subscription lapses, the team becomes read-only after a 14-day grace period, and its server planner is deleted 90 days after that unless renewed.</li>
       </ul>
