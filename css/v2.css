@@ -1,5 +1,5 @@
 /* Projomia site v2 — "Site sheet" */
-:root{color-scheme:light;--brass:#b8370b;--muted:#4a5750;--card:#fff;--paper:#fff;--g:#13251c;--g2:#1d3a2b;--mint:#e9f1ec;--ink:#111a15;--mute:#4a5750;--line:#d9e0dc;--o:#ff5b1f;--o2:#d94310;--w:#fff;--max:1240px}
+:root{color-scheme:light;--brass:#b8370b;--muted:#4a5750;--card:#fff;--paper:#fff;--g:#13251c;--g2:#1d3a2b;--mint:#e9f1ec;--ink:#111a15;--mute:#4a5750;--line:#d9e0dc;--o:#ff5b1f;--o2:#d94310;--w:#fff;--max:1680px;--doc:880px;--gutter:max(5vw,16px)}
 *{box-sizing:border-box;min-width:0}
 html{scroll-padding-top:80px;-webkit-text-size-adjust:100%}
 body{margin:0;background:var(--w);color:var(--ink);font:17px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif;overflow-x:clip}
@@ -11,7 +11,8 @@ h2{font-size:clamp(30px,3.6vw,46px)}
 h3{font-size:21px;line-height:1.2;font-stretch:100%}
 p{margin:0 0 1em}
 :focus-visible{outline:3px solid var(--o);outline-offset:3px}
-.wrap{max-width:var(--max);margin:0 auto;padding-inline:max(5vw,16px)}
+/* --max is the content width; the gutter is added on top so it never eats into the content on large screens */
+.wrap{max-width:calc(var(--max) + 2 * var(--gutter));margin:0 auto;padding-inline:var(--gutter)}
 .band{padding-block:clamp(48px,7vw,104px)}
 .dark{background:var(--g);color:#eef4f0}
 .dark a{color:#fff}
@@ -146,7 +147,7 @@ footer small{display:block;color:#7f958a;font-size:13px}
 
 /* ---------- content pages ---------- */
 .pagehead{padding-block:clamp(44px,6vw,88px) clamp(40px,5vw,72px)}
-.pagehead .wrap,.doc>.wrap{max-width:calc(880px + 2 * max(5vw,16px))}
+.pagehead .wrap,.doc>.wrap{max-width:calc(var(--doc) + 2 * var(--gutter))}
 .pagehead h1{color:#fff;max-width:20ch}
 .kicker{color:var(--o);font-weight:700;font-size:15px;margin:0 0 14px}
 .promise,.philosophy{font-size:clamp(18px,1.7vw,21px);line-height:1.55;color:#c5d6cc;max-width:62ch;margin:0 0 .8em}
@@ -188,6 +189,17 @@ footer small{display:block;color:#7f958a;font-size:13px}
 .notfound{min-height:52vh;display:flex;align-items:center}
 .notfound .actions a{border-color:#fff;color:#fff}
 .notfound .actions a.primary{border-color:var(--o)}
+
+/* ---------- laptops and larger: scale up with the screen ---------- */
+@media(min-width:1241px){
+ :root{--doc:clamp(880px,66vw,1120px)}
+ h1{font-size:clamp(60px,4.4vw,80px)}
+ h2{font-size:clamp(44px,3.2vw,56px)}
+ .shots,.pair{width:100%;max-width:clamp(520px,80vh,680px);justify-self:center}
+ .steps img{width:100%;max-width:380px}
+ .faq{max-width:1040px}
+ .doc .workflow>li{max-width:none}
+}
 
 /* ---------- floating contact ---------- */
 .floating-contact .float-apple,.floating-contact .float-play{background:var(--g);border:1px solid #ffffff33}
