@@ -200,6 +200,12 @@ footer small{display:block;color:#7f958a;font-size:13px}
  .faq{max-width:1040px}
  .doc .workflow>li{max-width:none}
 }
+/* short laptop screens: keep the download buttons on the first screen */
+@media(min-width:1241px) and (max-height:800px){
+ .hero.band,.hero .band{padding-block:40px 64px}
+ .hero h1{font-size:clamp(46px,3.5vw,60px)}
+ .hero .lead{margin-bottom:22px}
+}
 
 /* ---------- floating contact ---------- */
 .floating-contact .float-apple,.floating-contact .float-play{background:var(--g);border:1px solid #ffffff33}
