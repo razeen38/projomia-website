@@ -2,13 +2,8 @@
 <html lang="en">
 <head>
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self' 'unsafe-inline' https://www.googletagmanager.com https://*.googletagmanager.com https://*.google-analytics.com; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src 'self' https://fonts.gstatic.com; img-src 'self' data: https://toolbox.marketingtools.apple.com https://tools.applemarketingtools.com https://*.google-analytics.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com; connect-src 'self' https://*.google-analytics.com https://*.analytics.google.com https://*.googletagmanager.com https://*.g.doubleclick.net https://www.google.com; frame-src https://www.googletagmanager.com; object-src 'none'; base-uri 'self'; form-action 'self'; upgrade-insecure-requests"><meta name="referrer" content="strict-origin-when-cross-origin"><script>if(window.top!==window.self){try{window.top.location=window.self.location}catch(e){document.documentElement.style.display="none"}}</script>
-<!-- Google tag (GTM-WRR46BM2) -->
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-WRR46BM2"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
+<!-- Google Tag Manager loads only after consent -->
+<link rel="stylesheet" href="/css/consent.css"><script src="/js/consent.js" defer></script>
 
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -32,7 +27,7 @@
 <div class="wrap">
       <p>This policy covers every part of Projomia: the apps for iPhone, Mac, Android and Windows; Wi-Fi sync between your own devices; Projomia Team (team accounts, the shared Work Flow planner, discussions and records shared into them); optional Projomia AI; the Mac and Windows connection for AI assistants (MCP); and the projomia.com website. The data practices below apply when a feature is available in your version and you use it.</p>
       <p>Projomia for iPhone is available on the App Store. Android is distributed through Google Play testing. Public Mac App Store and Microsoft Store availability have not been confirmed. Test builds can include features ahead of the store release.</p>
-      <p>Last updated 25 December 2026. In this policy, “Projomia”, “we” and “us” mean Razeen Abdul Rahiman, the publisher of the Projomia apps and website.</p>
+      <p>Last updated 28 December 2026. In this policy, “Projomia”, “we” and “us” mean Razeen Abdul Rahiman, the publisher of the Projomia apps and website.</p>
 
       <h2>In short</h2>
       <ul>
@@ -40,11 +35,11 @@
         <li><strong>Team uses a device-based account.</strong> You choose a display name and job title. Setting up Team does not require an email address, phone number or password.</li>
         <li><strong>Team keeps shared planning data and delivers messages temporarily.</strong> Messages are available from the service for up to 72 hours. Encrypted attachments can be downloaded for up to 24 hours for documents and drawings or 72 hours for photos and voice notes. Device copies, reports and backups have separate retention rules below.</li>
         <li><strong>AI connections and automatic actions are optional.</strong> Optional AI uses your own OpenAI account. You can also choose to connect an AI assistant through MCP on Mac and Windows.</li>
-        <li><strong>No ads, no tracking, no selling of data.</strong> The apps have no analytics, no advertising identifier and no third-party tracking.</li>
+        <li><strong>No ads, no tracking, no selling of data.</strong> The apps have no analytics, no advertising identifier and no third-party tracking. The Team server keeps its own <a href="#usage-counts">usage counts</a>, and this website uses Google Analytics only if you agree.</li>
       </ul>
 
       <h2>Your project library on each device</h2>
-      <p>Photographs, notes, drawings, documents, Planner and Work Flow, Journal, Daily Log, inspections, project team details and saved AI conversations are stored in the app on the device where you create or save them. This is true on iPhone, Mac, Android and Windows. Projomia does not make a server copy of your full library. The Team service handles the shared planner and records you choose to share as described below.</p>
+      <p>Photographs, notes, drawings, documents, Planner and Work Flow, Journal, Daily Log, inspections, project team details and saved AI conversations are stored in the app on the device where you create or save them. This is true on iPhone, Mac, Android and Windows. Projomia does not make a server copy of your full library. The Team service handles the shared planner, the project’s shared list of <a href="#project-contacts">companies and contacts</a>, and records you choose to share, as described below.</p>
       <p>Each installation is separate. A phone and a computer owned by the same person do not share anything unless you sync them over Wi-Fi or share a record in a team discussion. A backup or import file you make moves your local work to another device; it does not contain your team account, team access or credentials.</p>
 
       <h2>Wi-Fi sync between your own devices</h2>
@@ -65,10 +60,16 @@
         <li>a notification token, if you allow notifications.</li>
       </ul>
       <p>Your name and designation are shown only to members of teams you join, for example “Razeen - Projects Manager”. There is no public profile, no user directory and no search. People join a team only through an invite link or QR code.</p>
+      <p>You can also set a status (vacation, not at work, busy or in a meeting), an end time and an away message. The server stores them and shows them to members of every team you are in until you clear them. If someone mentions you or writes to you while you are away, your status and away message can be posted in that discussion.</p>
 
       <h3>Teams, roles and invites</h3>
       <p>The server stores each team’s name and project link, its members and their roles (Owner, Admin, Editor, Viewer, and any areas or activities an Editor is limited to), invites and join requests, and a team history of who joined, left, was removed or changed role, with dates. Team members can see the member list, names, designations and roles.</p>
       <p>An Admin can link a member to a person in the project’s team list so the app can show who is responsible for an activity. When someone is removed, their device keeps a read-only copy of the planner as of that time. The Owner can ask the app to remove team data from that device; this is applied when the device next connects and is not guaranteed if it never does.</p>
+
+      <h3 id="project-contacts">Companies and contacts in a Team Project</h3>
+      <p>In a Team Project, the list of project teams (contractors, suppliers, departments and similar) is shared through the server so every member sees the same list. For each company the server stores what members enter: name, trade, phone, email, website, address and a note. For each person listed in a company it stores name, role, phone, mobile, email and a note, and whether they are the main contact, plus who added or changed the entry and when. All members of that team can see this list. We do not use these details for marketing, do not contact these people, and do not match them with Projomia accounts.</p>
+      <p>Add only people whose work details you are allowed to share with the team, tell them where appropriate, and keep notes to what the project needs. When a member removes a person, the server erases that person’s phone, mobile, email and note and keeps only the name and role, so older records still make sense. A removed company is hidden in the app, but the server keeps it, marked as removed, until the team is deleted. Members’ devices can keep their own copies.</p>
+      <p><strong>If someone added you.</strong> Your details may be in Projomia even if you do not use it, because a member of a project team entered them. You can ask us what we hold about you, and ask us to correct or erase it, at <a href="mailto:support@projomia.com">support@projomia.com</a>. Tell us the project or company so we can find the entry.</p>
 
       <h3>The shared Work Flow planner</h3>
       <p>In a Team Project the Work Flow planner is shared: areas, activities, requirements, assignments, progress and the text you write in them. The server stores the current planner and a history of changes, including who created and who last changed each item and when. Members can see this through the small info button under each item. The planner is protected in transit and on the server’s disk but is <strong>not</strong> end-to-end encrypted, because the server must read changes to enforce each member’s permissions. Planner history can include changes to items that have been removed. The server keeps that history with the team’s records.</p>
@@ -79,7 +80,7 @@
       <p>Team discussions are like a group chat for the project. The server stores each discussion’s title, status, the planner items it is linked to and who it is visible to (everyone in the team or selected members). Message text and attachment references are available from the Team service for <strong>up to 72 hours</strong>. Scheduled cleanup removes expired messages. Attached files have their own expiry times below. A member who joins later can see messages that are still within those 72 hours.</p>
       <p>To show ticks and “Seen by”, the server records when each message was delivered to and read by each recipient, and members can see this in Message info. The app also keeps a copy of discussions on your device so you can read them offline; that copy stays until you delete it or remove the app.</p>
       <p><strong>Attachments</strong> (photos, voice notes, PDFs and office documents, drawings) are encrypted on your device with a new key for each file before upload. Photos are resized for sharing. Cloudflare R2 stores the encrypted files. Downloads expire after 24 hours for documents and drawings and after 72 hours for photos and voice notes. Scheduled cleanup removes expired files. After that a member can ask the sender to share it again. The file key travels inside the message. Message text is currently protected in transit and on disk, but not yet end-to-end encrypted, so it can be read by the Projomia server while it is held. End-to-end encryption of messages is planned; we will update this policy when it is available.</p>
-      <p><strong>Reporting.</strong> Any member who can see a message can report it. A report sends us a copy of that message as it appears on the reporter’s device, with the reporter, sender and team. Reports are kept until they are reviewed and resolved.</p>
+      <p><strong>Reporting.</strong> To report a message, contact your team’s Owner or an Admin, who can remove a member, or email us. If an app version sends us a report directly, it includes a copy of that message as it appears on the reporter’s device, with the reporter, sender and team. We use reports to review possible misuse. Each report is deleted 30 days after it was made.</p>
 
       <h3>Sharing records in a discussion</h3>
       <p>You can share photos, notes, journal entries, daily logs, documents, drawings and inspections from your library into a discussion. Before sending, you review each record, choose which planner places to include, and choose which linked records to include; linked records are off until you tick them. A share contains a copy of each record’s text, its attachments (encrypted as above) and the planner places you included.</p>
@@ -87,7 +88,7 @@
       <p>Photographs shared in a discussion are resized and keep only their orientation and capture date; GPS location and camera details are always removed. Documents and drawings are sent as the original file, including anything stored inside it.</p>
 
       <h3 id="usage-counts">Usage counts</h3>
-      <p>The Projomia Team server counts how the service is used so that we can apply transfer allowances, understand running costs, and find and fix problems. It counts how many bytes each team owner’s teams upload and download each month. For each team it also records, by the minute: how many text messages were sent and their total size, how many planner changes were made, and how many bytes were uploaded or offered for download. Each of these counts is stored with the team, its plan and the random account identifier of the team’s owner at that time.</p>
+      <p>The Projomia Team server counts how the service is used so that we can apply transfer allowances, understand running costs, and find and fix problems. It counts how many bytes each team owner’s teams upload and download each month. For each team it also records, by the minute: how many text messages were sent and their total size, how many planner changes were made, and how many bytes were uploaded or offered for download. Each of these counts is stored with the team, its plan and the random account identifier of the team’s owner at that time. When an owner’s account is deleted, that identifier is removed from the counts.</p>
       <p>To count active devices, the server also stores a coded mark when a device sends a text message, changes the planner or completes an upload. The mark is made from the device identifier with a secret key and does not contain your name. It is not anonymous: we hold the key, so it is personal data and we treat it that way.</p>
       <p>These counts never contain message text, file names, file contents, project names or your location. They are made on our server, not by an analytics service in the app. They are not used for advertising and are not shared with anyone other than the providers that host the server and its backups.</p>
 
@@ -141,6 +142,16 @@
         <li><strong>Location:</strong> not used. Projomia does not collect your live location. A photo’s own file can contain location metadata from your camera, as described above.</li>
       </ul>
 
+      <h2 id="legal-basis">Why we may use your data</h2>
+      <p>Data protection laws, including the Saudi Personal Data Protection Law and the EU GDPR, require a legal basis for each use of personal data. We rely on:</p>
+      <ul>
+        <li><strong>Providing the service you asked for (our agreement with you):</strong> your Team account and device details, teams and roles, status and away messages, the shared planner, discussions, attachments and delivery of messages.</li>
+        <li><strong>Legitimate interests:</strong> keeping the service secure and preventing abuse (device checks, the network address hash, rate limits, logs and message reports); being able to recover it (backups); applying allowances and understanding costs and faults (usage counts); and letting a project team keep a shared list of its work contacts. We use only what each purpose needs. You can object by contacting us.</li>
+        <li><strong>Your consent:</strong> notifications, camera and microphone access, and Google Analytics on this website. You can withdraw it at any time in your device settings or, for this website, under <a href="#cookie-choices" data-cookie-choices>Cookie choices</a>.</li>
+        <li><strong>Legal obligation:</strong> answering valid legal requests and reporting a personal data breach where the law requires it.</li>
+      </ul>
+      <p>Setting up Team is optional. A display name and job title are needed for a Team account; a picture, status, away message and contact details are optional. We do not make automated decisions that have legal or similarly significant effects on you.</p>
+
       <h2>Where data is stored and who processes it</h2>
       <p>The Projomia Team server runs on Amazon Web Services in the Europe (Stockholm) region, in Sweden. Projomia uses these service providers only to run the service:</p>
       <ul>
@@ -150,7 +161,7 @@
         <li><strong>OpenAI</strong>, if you use optional Projomia AI or an MCP assistant that sends data to OpenAI. Other connected assistants and any tunnel provider you choose handle data they receive as described above.</li>
         <li>When paid plans start: <strong>RevenueCat</strong> and <strong>Stripe</strong>.</li>
       </ul>
-      <p>Your information may therefore be processed outside your country. We use encrypted connections for all transfers.</p>
+      <p>Your information may therefore be processed outside your country. If you are in Saudi Arabia, your Team data is stored in Sweden. Cloudflare, Apple and Google may process it in other countries too. We send them only what the service needs, use encrypted connections for all transfers, and rely on the data protection terms these providers offer.</p>
       <p><strong>Server logs.</strong> The server records requests (time, address path, result and duration) to keep the service running. Your network address is used for rate limits in short-lived counters and is not stored in these logs or with your account, apart from the one-way hash described above.</p>
       <p><strong>Backups.</strong> The team server’s database is backed up nightly into encrypted backups stored in Cloudflare R2. Each backup is kept for 7 days and then deleted, so information deleted from the server, such as a recently expired message, can remain in an encrypted backup for up to 7 more days. Backups are used only to restore the service. Attachments are not in these backups. Until 14 December 2026 the server ran on hardware we operate in Saudi Arabia; a switched-off copy of that server and its encrypted backups is kept there only for recovery and will be deleted when no longer needed.</p>
 
@@ -163,8 +174,10 @@
         <li>Discussion titles and settings: until the team is deleted.</li>
         <li>Discussion messages and read receipts: available from the service for up to 72 hours. Scheduled cleanup removes expired data.</li>
         <li>Encrypted attachments: downloads expire after 24 hours for documents and drawings or 72 hours for photos and voice notes. Scheduled cleanup removes expired files and keeps file records for seven more days.</li>
-        <li>Message reports: until reviewed and resolved.</li>
-        <li>Usage counts: until the team is deleted.</li>
+        <li>Message reports: 30 days.</li>
+        <li>Status and away message: until you clear them or delete your account.</li>
+        <li>Companies and contacts in a Team Project: until the team is deleted, unless we erase them on request. A removed person’s phone, mobile, email and note are erased when they are removed.</li>
+        <li>Usage counts: until the team is deleted. A former owner’s identifier is removed when their account is deleted.</li>
         <li>Coded device activity marks: about 40 days, or until the team is deleted if that is sooner.</li>
         <li>Encrypted server backups: 7 days.</li>
         <li>When paid plans start: if a subscription lapses, the team becomes read-only after a 14-day grace period, and its server planner is deleted 90 days after that unless renewed.</li>
@@ -176,12 +189,12 @@
       <ul>
         <li><strong>Delete local data</strong> with the app’s deletion and Cleanup controls. Deleting the app removes its on-device library (on iPhone, offloading keeps it). Removing the Mac or Windows application alone may leave its library on that computer. Copies on paired devices, exports, Photos, shared files and device backups are separate and are not erased.</li>
         <li><strong>Delete your team account</strong> in the app. If you own a team, transfer or delete it first. Your account is deleted 7 days after the request, and you can cancel during that time. Deletion removes your account, device and memberships. Messages you sent expire within 72 hours as usual. Planner changes you made remain part of the team’s planner and history, which other members need.</li>
-        <li><strong>Export your team data</strong> in the app as a file with your profile, memberships and planner contributions.</li>
+        <li><strong>Export your team data</strong> in the app as a file with your profile, device details and memberships. For a copy of your planner contributions or anything else we hold about you, contact us.</li>
         <li><strong>Correct</strong> your name, designation or picture in the app at any time.</li>
         <li><strong>Leave a team</strong> at any time; a team Owner or Admin can also remove members.</li>
         <li><strong>Stop AI sharing</strong> by not starting AI requests, turning off automatic AI folder rules, and disconnecting your OpenAI credential. Data already sent to OpenAI follows OpenAI’s procedures; use <a href="https://privacy.openai.com/">OpenAI’s privacy portal</a>.</li>
       </ul>
-      <p>Depending on where you live, you may have rights to access, correct, delete or receive a copy of your personal data, to withdraw consent, and to complain to a data protection authority. Because Team has no email or login, we can identify your account only from the app on your device; please use the in-app controls first, or contact us and we will help. If you cannot reach your device, contact us. We do not hold your local project library and cannot retrieve or delete it.</p>
+      <p>Depending on where you live, you may have rights to know how your personal data is used, to access, correct, delete or receive a copy of it, to object to or restrict its use, to withdraw consent, and to complain to a data protection authority. In Saudi Arabia that is the Saudi Data and Artificial Intelligence Authority (SDAIA). We answer requests within 30 days, or tell you within that time if we need longer and why. Because Team has no email or login, we can identify your account only from the app on your device; please use the in-app controls first, or contact us and we will help. If you cannot reach your device, contact us. We do not hold your local project library and cannot retrieve or delete it.</p>
 
       <h2>What Projomia does not do</h2>
       <p>Projomia does not show ads, does not sell or rent personal data, does not track you across other companies’ apps or websites, does not use an advertising identifier, and has no analytics or crash-reporting services in the apps. It does not read your contacts or your whole photo library, and it does not collect your live location.</p>
@@ -196,10 +209,10 @@
       <p>We respond to valid legal requests for data we hold. This may include Team account and membership data, the shared planner, discussion data, reports and retained backups. Attachments we hold are encrypted. Your device-local library is outside our control.</p>
 
       <h2>Store privacy labels</h2>
-      <p>Depending on the version and store, privacy disclosures for Team may include: name (your display name and designation), User ID, and photos, audio and other user content you share in a team, linked to your team account and used only for app functionality. With optional OpenAI use or assistants you connect on Mac or Windows, these providers can also receive Email Address (OpenAI sign-in only), Photos, Precise Location (inside original photographs) and Other User Content as described above. None of it is used for tracking.</p>
+      <p>Depending on the version and store, privacy disclosures for Team may include: name (your display name and designation), User ID, and photos, audio and other user content you share in a team, linked to your team account and used for app functionality; phone numbers, email addresses and physical addresses that members enter for project contacts, used for app functionality; and usage data (the counts and coded device marks described above), used for app functionality and analytics. With optional OpenAI use or assistants you connect on Mac or Windows, these providers can also receive Email Address (OpenAI sign-in only), Photos, Precise Location (inside original photographs) and Other User Content as described above. None of it is used for tracking.</p>
 
       <h2>This website</h2>
-      <p>The projomia.com website (not the apps) uses Google Tag Manager and Google Analytics to count visits and see which pages are useful. When you visit, Google receives your IP address, browser and device details, the pages you view and the site that referred you, and may set first-party cookies. We use this only as aggregated statistics and not for advertising. Google processes it under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can block it with your browser’s privacy settings or the <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt-out add-on</a>. Team invite links on j.projomia.com open the app to join a team; they show only what is needed to decide whether to join. None of the website analytics runs inside the apps.</p>
+      <p>The projomia.com website (not the apps) uses Google Tag Manager and Google Analytics to count visits and see which pages are useful, but only if you choose Accept when the site asks. Nothing is loaded from Google Tag Manager or Google Analytics before that or if you choose Decline. If you accept, Google receives your IP address, browser and device details, the pages you view and the site that referred you, and may set first-party cookies. We use this only as aggregated statistics and not for advertising. Google processes it under the <a href="https://policies.google.com/privacy">Google Privacy Policy</a>. You can change your answer at any time under <a href="#cookie-choices" data-cookie-choices>Cookie choices</a>. You can also block it with your browser’s privacy settings or the <a href="https://tools.google.com/dlpage/gaoptout">Google Analytics opt-out add-on</a>. The site’s fonts load from Google Fonts for every visitor, so Google receives your IP address and browser details to deliver them. Team invite links on j.projomia.com open the app to join a team; they show only what is needed to decide whether to join. None of the website analytics runs inside the apps.</p>
 
       <h2>Changes to this policy</h2>
       <p>We will update this page when Projomia changes how it handles data, including before end-to-end encryption, paid plans or a new hosting provider are introduced, and change the date above.</p>
