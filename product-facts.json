@@ -13,12 +13,12 @@
     "ar"
   ],
   "positioning": {
-    "en": "Construction app for site photos, daily logs and project context.",
-    "ar": "تطبيق إنشاءات لصور الموقع والسجلات اليومية وسياق المشروع."
+    "en": "Construction site coordination and AI-assisted reporting.",
+    "ar": "تنسيق العمل في مواقع البناء وإعداد التقارير بمساعدة الذكاء الاصطناعي."
   },
   "description": {
-    "en": "Free construction app for iPhone for site photos, daily logs, inspections and project context, with optional Team collaboration and OpenAI-powered assistance.",
-    "ar": "تطبيق إنشاءات مجاني لأجهزة iPhone لصور الموقع والسجلات اليومية والفحوصات وسياق المشروع، مع تعاون اختياري عبر Team ومساعدة اختيارية عبر OpenAI."
+    "en": "Organise site work, track progress and blockers, and keep photos, drawings and daily logs together. Draft site reports from project records with optional AI.",
+    "ar": "نظّم العمل في الموقع، وتابع التقدّم والمعوّقات، واجمع الصور والرسومات والسجلات اليومية. أعدّ مسودات التقارير من سجلات المشروع بمساعدة الذكاء الاصطناعي الاختياري."
   },
   "audience": {
     "en": "Site engineers, civil engineers, contractors and project managers",
@@ -300,8 +300,8 @@
         "ar": "Projomia AI على iPhone"
       },
       "detail": {
-        "en": "Connect your own OpenAI API key or use ChatGPT sign-in where supported. Sending a question authorizes retrieval of relevant project context and may include originals. Prioritizing sources guides retrieval. Replies stay unverified until checked against project records.",
-        "ar": "اربط مفتاح OpenAI API الخاص بك أو سجّل الدخول عبر ChatGPT حيث يتوفر. إرسال السؤال يأذن باسترجاع سياق المشروع ذي الصلة وقد يشمل النسخ الأصلية. ترتيب أولوية المصادر يوجّه الاسترجاع. تبقى الردود غير متحقّق منها حتى تراجعها مقابل سجلات المشروع."
+        "en": "Connect your own OpenAI API key or use ChatGPT sign-in where supported. Sending a question authorizes retrieval of relevant project context and may include originals. Prioritizing sources guides retrieval. Ask for a draft daily site report or progress update from project records, then review the draft and its sources before sharing.",
+        "ar": "اربط مفتاح OpenAI API الخاص بك أو سجّل الدخول عبر ChatGPT حيث يتوفر. إرسال السؤال يأذن باسترجاع سياق المشروع ذي الصلة وقد يشمل النسخ الأصلية. ترتيب أولوية المصادر يوجّه الاسترجاع. يمكنك طلب مسودة تقرير يومي للموقع أو تقرير تقدّم من سجلات المشروع، ثم مراجعة المسودة ومصادرها قبل مشاركتها."
       },
       "sources": [
         "apple",
