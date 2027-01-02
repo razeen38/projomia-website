@@ -179,6 +179,21 @@
       ]
     },
     {
+      "id": "wifi-sync",
+      "name": {
+        "en": "Phone-to-computer Wi-Fi sync",
+        "ar": "مزامنة الهاتف والكمبيوتر عبر Wi-Fi"
+      },
+      "detail": {
+        "en": "Pair compatible devices on the same Wi-Fi once. Press Sync Now to bring site photos from your phone into the same project on your computer. Repeated sync updates matching records without creating duplicate copies. The records that can sync depend on both app versions.",
+        "ar": "اقرن الجهازين المتوافقين على شبكة Wi-Fi نفسها مرة واحدة. اضغط «مزامنة الآن» لنقل صور الموقع من هاتفك إلى المشروع نفسه على الكمبيوتر. تحدّث المزامنة المتكررة السجلات المطابقة من دون إنشاء نسخ مكررة. تعتمد السجلات التي يمكن مزامنتها على إصدار التطبيق على كل جهاز."
+      },
+      "sources": [
+        "privacy",
+        "support"
+      ]
+    },
+    {
       "id": "offline",
       "name": {
         "en": "Offline work and backups",
