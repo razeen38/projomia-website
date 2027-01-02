@@ -114,7 +114,7 @@ def render_evaluation(html, lang):
         for item in FACTS[key]:
             detail = escape(item["detail"][lang])
             if item.get("storeUrl"):
-                link = "صفحة App Store" if ar else "View App Store listing"
+                link = "عرض صفحة المتجر" if ar else "View store listing"
                 detail += f' <a href="{escape(item["storeUrl"])}">{link}</a>.'
             entries.extend((f'<dt><strong>{escape(item["name"][lang])}</strong></dt>', f"<dd>{detail}</dd>"))
         sections.append("\n".join([f'<section aria-labelledby="{key}">',

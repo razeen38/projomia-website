@@ -91,13 +91,16 @@
         "ar": "Windows"
       },
       "detail": {
-        "en": "A desktop build exists. Public Microsoft Store availability was not confirmed. Desktop functionality varies by build.",
-        "ar": "توجد نسخة لسطح المكتب. لم يتأكد توفرها العام على Microsoft Store. تختلف الوظائف حسب الإصدار."
+        "en": "Projomia for Windows is available as a free download from Microsoft Store.",
+        "ar": "يتوفر Projomia لنظام Windows مجاناً على Microsoft Store."
       },
       "sources": [
-        "privacy"
+        "microsoft"
       ],
-      "status": "public_release_unconfirmed"
+      "status": "public",
+      "storeName": "Projomia",
+      "storeUrl": "https://apps.microsoft.com/detail/9nvmklbnkxq3",
+      "availabilityVerifiedOn": "2027-01-02"
     }
   ],
   "features": [
@@ -418,6 +421,13 @@
       "label": {
         "en": "Google Play testing access",
         "ar": "الوصول إلى اختبار Google Play"
+      }
+    },
+    "microsoft": {
+      "url": "https://apps.microsoft.com/detail/9nvmklbnkxq3",
+      "label": {
+        "en": "Microsoft Store listing for Projomia",
+        "ar": "صفحة Projomia على Microsoft Store"
       }
     },
     "mac-lookup": {

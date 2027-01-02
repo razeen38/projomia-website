@@ -32,7 +32,7 @@ Product facts checked 2026-12-20.
 - iPhone: Public App Store release. Requires iOS 26 or later. The app is free and available in English and Arabic. Core workflows, optional Projomia Team and optional Projomia AI are available.
 - Android: Google Play closed testing by invitation. Request access using the email registered with Google Play. Local records and Team are available to testers. Projomia AI is unavailable. Wi-Fi library sync and other capabilities depend on the test build.
 - Mac: A desktop build exists. Public availability on the Mac App Store was not confirmed. The privacy policy describes optional local Wi-Fi sync and MCP on supported desktop builds.
-- Windows: A desktop build exists. Public Microsoft Store availability was not confirmed. Desktop functionality varies by build.
+- Windows: Projomia for Windows is available as a free download from Microsoft Store.
 
 ## Pricing and accounts
 - iPhone app and core use: Free to download. Core local use requires neither a Projomia subscription nor a Team account. The app has no ads or cross-app tracking.
