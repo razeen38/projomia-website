@@ -1,5 +1,5 @@
 # Projomia
-> Construction app for site photos, daily logs and project context. Free construction app for iPhone for site photos, daily logs, inspections and project context, with optional Team collaboration and OpenAI-powered assistance.
+> Construction site coordination and AI-assisted reporting. Organise site work, track progress and blockers, and keep photos, drawings and daily logs together. Draft site reports from project records with optional AI.
 
 Product facts checked 2026-12-20.
 
@@ -44,7 +44,7 @@ Product facts checked 2026-12-20.
 - Discussions and selected records: Team needs internet access to exchange updates. Members can send messages and share selected records. Recipients choose which attachments to download and which records to save to their own library. Saved copies can outlast delivery expiry.
 
 ## AI integrations
-- Projomia AI on iPhone: Connect your own OpenAI API key or use ChatGPT sign-in where supported. Sending a question authorizes retrieval of relevant project context and may include originals. Prioritizing sources guides retrieval. Replies stay unverified until checked against project records.
+- Projomia AI on iPhone: Connect your own OpenAI API key or use ChatGPT sign-in where supported. Sending a question authorizes retrieval of relevant project context and may include originals. Prioritizing sources guides retrieval. Ask for a draft daily site report or progress update from project records, then review the draft and its sources before sharing.
 - Desktop MCP connections: MCP is separate from in-app Projomia AI. The privacy policy documents opt-in access to selected projects on supported desktop builds, including connections to Claude, ChatGPT, Gemini or other configured clients on Mac. Public desktop availability remains unconfirmed. MCP is not a released iPhone or Android feature.
 
 ## Privacy and data handling
